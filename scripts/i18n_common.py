@@ -31,6 +31,8 @@ This module reads the finished English HTML and:
 4. injects a reciprocal hreflang block + a static language switcher into EVERY page
    (English in place, idempotently, between ``<!-- i18n:… -->`` markers), writes
    ``/i18n/i18n.js`` (a dismissible "also available in …" suggestion, no redirects),
+   ``/i18n/attribution.js`` (adds the visit's referrer + utm_source to Stripe Payment
+   Links' client_reference_id; off with ``"attribution": false`` in the config),
    and rewrites the sitemap with every locale URL and xhtml:link alternates.
 
 Commands (run from the site repo root, after the page generators):
@@ -50,6 +52,14 @@ Config (i18n.config.json at the repo root):
   sitemap       sitemap file rewritten with locale URLs + alternates
   min_coverage  share of a page's words that must be translated to publish it (0.9)
   notranslate   CSS selectors treated as translate="no" when the generator can't mark data
+  index         optional indexing policy (absent = every published page is indexable):
+                  prune  globs of per-row pages that get `noindex, follow` unless kept
+                  keep   file of English URL paths that stay indexable (one per line, # comments)
+                  locale_coverage  share of words a translation needs to be indexable (1.0)
+                A localized copy is indexable only when its English page is, its coverage
+                reaches locale_coverage and its <title> and meta description are really
+                translated (not just carried over). Everything else is still published, but
+                as `noindex, follow`, without hreflang and outside the sitemap.
 
 Page scripts that set UI text at runtime read it from a string table the tool translates:
   <script type="application/json" id="i18n-strings" data-i18n>{"sending": "Sending…"}</script>
@@ -597,6 +607,58 @@ class Site:
         if gpath.exists():
             keep |= set(json.loads(gpath.read_text(encoding="utf-8")).get("keep", []))
         self.keep = keep
+        # indexing policy (see "index" in the module docstring)
+        self.index_cfg = self.cfg.get("index")
+        self.attribution = self.cfg.get("attribution", True)
+        self.prune = list((self.index_cfg or {}).get("prune", []))
+        self.keep_paths = set()
+        keep_file = (self.index_cfg or {}).get("keep")
+        if keep_file:
+            kp = self.root / keep_file
+            if not kp.exists():
+                sys.exit(f"index.keep file {keep_file} not found")
+            for line in kp.read_text(encoding="utf-8").splitlines():
+                line = line.split("#", 1)[0].strip()
+                if line:
+                    self.keep_paths.add(line)
+        self.locale_index_cov = float((self.index_cfg or {}).get("locale_coverage", 1.0))
+        self.index_langs = {}
+        # per-row pages matched by "prune" but not localized ("include" leaves them out):
+        # they still get noindex in place and leave the sitemap
+        self.prune_extra = []
+        if self.prune:
+            skip = set(LOCALES) | {".git", "node_modules", "venv", ".venv", "i18n", "locales", "__pycache__"}
+            extra = set()
+            for pat in self.prune:
+                for p in self.root.glob(pat):
+                    rel = p.relative_to(self.root).as_posix()
+                    if p.is_file() and rel.split("/")[0] not in skip and rel not in self.page_set:
+                        extra.add(rel)
+            self.prune_extra = sorted(extra)
+
+    def is_pruned(self, rel):
+        """A per-row page outside the keep list: published, but noindex."""
+        if not self.prune or rel == self.not_found:
+            return False
+        if not any(Path(rel).match(pat) or rel == pat for pat in self.prune):
+            return False
+        return clean_path(rel) not in self.keep_paths
+
+    def extra_page(self, path):
+        """The not-localized pruned page a URL path names, if any (clean URLs as url_to_page)."""
+        path = unquote(path or "/")
+        cands = [path + "index.html"] if path.endswith("/") else (
+            [path] if path.endswith(".html") else [path + ".html", path + "/index.html"])
+        for c in cands:
+            if c.lstrip("/") in self.prune_extra:
+                return c.lstrip("/")
+        return None
+
+    def hreflang_langs(self, rel, langs):
+        """The versions of a page that are indexable (so belong in hreflang and the sitemap)."""
+        if self.index_cfg is None:
+            return langs
+        return self.index_langs.get(rel, [] if self.is_pruned(rel) else [SOURCE])
 
     def _discover(self):
         excluded_dirs = set(LOCALES) | {".git", "node_modules", "venv", ".venv", "i18n", "locales",
@@ -665,6 +727,25 @@ def lookup(seg, catalog, keep):
     if auto_identity(seg.pattern, keep):
         return seg.pattern
     return None
+
+
+def _is_title(s):
+    return s.kind == "text" and s.ref[0][0].parent is not None and s.ref[0][0].parent.name == "title"
+
+
+def _is_description(s):
+    return (s.kind == "attr" and s.ref[0].name == "meta"
+            and (s.ref[0].get("name") or "").lower() == "description")
+
+
+def really_translated(segs, catalog, keep, pick):
+    """True when the page has segments of this kind and at least one of them has a real
+    translation (not just the English carried over as an identity), and none is missing."""
+    picked = [s for s in segs if pick(s)]
+    if not picked:
+        return False
+    found = [lookup(s, catalog, keep) for s in picked]
+    return all(t is not None for t in found) and any(t != s.pattern for s, t in zip(picked, found))
 
 
 def coverage(segs, catalog, keep):
@@ -736,11 +817,19 @@ def ordered_langs(site, langs):
     return [lg for lg in [SOURCE] + site.locales if lg in langs]
 
 
+ROBOTS_RE = re.compile(r"[ \t]*<meta\b[^>]*\bname\s*=\s*[\"']?robots[\"']?[^>]*>[ \t]*(?:\r?\n)?", re.I)
+NOINDEX_META = '<meta name="robots" content="noindex, follow">'
+
+
 def alternates_block(site, rel, langs, cur, has_og_locale, nl, indent):
     lines = ["<!-- i18n:alternates -->"]
-    for lg in ordered_langs(site, langs):
-        lines.append(f'<link rel="alternate" hreflang="{LOCALES[lg]["hreflang"]}" href="{site.url(rel, lg)}">')
-    lines.append(f'<link rel="alternate" hreflang="x-default" href="{site.url(rel, SOURCE)}">')
+    hl = site.hreflang_langs(rel, langs)
+    if cur not in hl:
+        lines.append(NOINDEX_META)
+    elif len(hl) > 1 or site.index_cfg is None:
+        for lg in ordered_langs(site, hl):
+            lines.append(f'<link rel="alternate" hreflang="{LOCALES[lg]["hreflang"]}" href="{site.url(rel, lg)}">')
+        lines.append(f'<link rel="alternate" hreflang="x-default" href="{site.url(rel, SOURCE)}">')
     if cur != SOURCE:
         lines.append(LOCALIZED_CSS)
     if len(langs) > 1:
@@ -751,6 +840,8 @@ def alternates_block(site, rel, langs, cur, has_og_locale, nl, indent):
             if lg != cur:
                 lines.append(f'<meta property="og:locale:alternate" content="{LOCALES[lg]["og"]}">')
         lines.append(f'<script src="/i18n/i18n.js?v={VERSION}" defer></script>')
+    if site.attribution:
+        lines.append(f'<script src="/i18n/attribution.js?v={ATTRIBUTION_VERSION}" defer></script>')
     lines.append("<!-- /i18n:alternates -->")
     return "".join(indent + line + nl for line in lines)
 
@@ -872,6 +963,8 @@ def inject(text, site, rel, langs, cur, is_404=False):
     body = text[head_end:]
     if is_404:
         return head + body
+    if cur not in site.hreflang_langs(rel, langs):
+        head = ROBOTS_RE.sub("", head)  # the generator's "index, follow" would contradict noindex
     has_og_locale = re.search(r"property\s*=\s*[\"']og:locale[\"']", head, re.I) is not None
     m = CANON_RE.search(head)
     if m:
@@ -1091,6 +1184,16 @@ def scan(site, catalogs):
             if cov >= site.min_cov and title_ok:
                 langs.append(lg)
         site.page_langs[rel] = langs
+        if site.index_cfg is not None:
+            idx = [] if site.is_pruned(rel) else [SOURCE]
+            if idx:
+                for lg in langs[1:]:
+                    cat = catalogs.get(lg, {})
+                    if (covs[lg] >= site.locale_index_cov - 1e-9
+                            and really_translated(segs, cat, site.keep, _is_title)
+                            and really_translated(segs, cat, site.keep, _is_description)):
+                        idx.append(lg)
+            site.index_langs[rel] = idx
         report[rel] = covs
         seen = set()
         for s in segs:
@@ -1373,6 +1476,60 @@ I18N_JS = r"""/* i18n.js — DataEngineered language suggestion. Generated by sc
 """
 
 
+# Checkout attribution. Payment Links cannot take per-visitor metadata, but Stripe stores
+# client_reference_id (letters, digits, "-" and "_", at most 200 characters) on the Checkout
+# Session. This script appends where the visit came from to the build-time value
+# (<brand>_<lang>_<surface>):  roasterdb_fr_home__r-www_google_com__u-newsletter
+# ("." in the host is written "_"; parts are joined by "__"). The delivery worker parses it
+# back (parseClientReference) into the order email and the session's metadata.
+# It stores {referrer host, utm_*} in sessionStorage only (this tab, this subdomain, no
+# cookies) and sends nothing anywhere; links are rewritten in the page.
+ATTRIBUTION_VERSION = "1"
+ATTRIBUTION_JS = r"""/* attribution.js — DataEngineered checkout attribution. Generated by scripts/i18n_common.py; do not edit.
+   Adds this visit's referrer host and utm_source to Stripe Payment Links' client_reference_id
+   (stored by Stripe on the Checkout Session) and passes utm_* through. sessionStorage only. */
+(function () {
+  'use strict';
+  var KEY = 'de-attr';
+  var UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+  var OWN = /(^|\.)dataengineered\.io$|\.pages\.dev$/;
+  var a = null;
+  try { a = JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (e) {}
+  var q = new URLSearchParams(location.search), utm = {}, hasUtm = false, ref = '';
+  UTM.forEach(function (k) { var v = q.get(k); if (v) { utm[k] = v.slice(0, 150); hasUtm = true; } });
+  try { ref = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) {}
+  if (ref === location.hostname) ref = '';
+  // A campaign or an outside referrer starts a new attribution; another DataEngineered
+  // site only counts when nothing is known yet (sessionStorage is per subdomain).
+  if (hasUtm || (ref && !OWN.test(ref)) || !a) {
+    a = { r: ref || (a && a.r) || 'direct', u: hasUtm ? utm : ((a && a.u) || {}) };
+    try { sessionStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {}
+  }
+  function clean(v, n) { return String(v || '').replace(/[^A-Za-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, n); }
+  var tag = '__r-' + (a.r.replace(/[^a-z0-9.-]/g, '').replace(/\./g, '_').slice(0, 80) || 'direct');
+  if (a.u.utm_source) tag += '__u-' + clean(a.u.utm_source, 60);
+  function rewrite(el) {
+    var url;
+    try { url = new URL(el.href); } catch (e) { return; }
+    if (url.hostname !== 'buy.stripe.com') return;
+    var base = (url.searchParams.get('client_reference_id') || 'unknown').split('__')[0];
+    url.searchParams.set('client_reference_id', (base + tag).slice(0, 200));
+    UTM.forEach(function (k) { if (a.u[k] && !url.searchParams.get(k)) url.searchParams.set(k, a.u[k]); });
+    if (el.href !== url.href) el.href = url.href;
+  }
+  function all() { Array.prototype.forEach.call(document.querySelectorAll('a[href*="buy.stripe.com"]'), rewrite); }
+  all();
+  // Links added later (filters, modals) are caught when they are used.
+  ['click', 'auxclick', 'contextmenu'].forEach(function (t) {
+    document.addEventListener(t, function (e) {
+      var el = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (el) rewrite(el);
+    }, true);
+  });
+})();
+"""
+
+
 def git_file_count(root):
     candidates = [os.environ.get("I18N_GIT"), "git",
                   os.path.expandvars(r"%LOCALAPPDATA%\Programs\PortableGit\cmd\git.exe")]
@@ -1413,7 +1570,12 @@ def rewrite_sitemap(site):
     for loc, fields in entries:
         parts = urlsplit(loc)
         rel = site.url_to_page(parts.path) if parts.netloc == site.host else None
+        if rel is None and parts.netloc == site.host and site.extra_page(parts.path):
+            if site.is_pruned(site.extra_page(parts.path)):
+                continue  # a pruned page that is not localized
         langs = site.page_langs.get(rel, [SOURCE]) if rel else [SOURCE]
+        if rel:
+            langs = site.hreflang_langs(rel, langs)
         for lg in ordered_langs(site, langs):
             u = loc if lg == SOURCE else site.url(rel, lg)
             block = ["  <url>", f"    <loc>{html.escape(u)}</loc>"]
@@ -1467,6 +1629,24 @@ def cmd_build(site, args):
                 f.write(out)
             written[lg] += 1
 
+    for rel in site.prune_extra:
+        src_text = site.read(rel)
+        text = strip_blocks(src_text)
+        if site.is_pruned(rel):
+            head_end = text.lower().find("</head>")
+            if head_end >= 0:
+                nl = "\r\n" if "\r\n" in text else "\n"
+                head = ROBOTS_RE.sub("", text[:head_end])
+                m = CANON_RE.search(head)
+                at = m.end() if m else len(head)
+                block = f"<!-- i18n:alternates -->{nl}{NOINDEX_META}{nl}<!-- /i18n:alternates -->{nl}"
+                if m and not m.group(2):
+                    block = nl + block
+                text = head[:at] + block + head[at:] + text[head_end:]
+        if text != src_text:
+            with open(site.root / rel, "w", encoding="utf-8", newline="") as f:
+                f.write(text)
+
     for lg in site.locales:
         if written[lg]:
             (site.root / lg / MARKER_NAME).write_text(
@@ -1475,9 +1655,28 @@ def cmd_build(site, args):
     js = site.root / "i18n" / "i18n.js"
     js.parent.mkdir(exist_ok=True)
     js.write_text(I18N_JS, encoding="utf-8", newline="\n")
+    if site.attribution:
+        (site.root / "i18n" / "attribution.js").write_text(ATTRIBUTION_JS, encoding="utf-8", newline="\n")
     n_sitemap = rewrite_sitemap(site)
 
     print(f"pages: {len(site.pages)}   sitemap URLs: {n_sitemap}")
+    if site.index_cfg is not None:
+        pruned = sum(1 for r in site.pages + site.prune_extra if site.is_pruned(r))
+        print(f"  index policy: {pruned} English page(s) noindex (pruned), "
+              f"{len(site.pages) + len(site.prune_extra) - pruned} indexable; keep list {len(site.keep_paths)} path(s)")
+        missing = sorted(p for p in site.keep_paths if not site.url_to_page(p) and not site.extra_page(p))
+        if missing:
+            print(f"  WARN keep list paths with no page: {', '.join(missing[:10])}")
+        for lg in site.locales:
+            n = sum(1 for r in site.pages if lg in site.index_langs.get(r, []))
+            names = [clean_path(r) for r in site.pages if lg in site.index_langs.get(r, [])]
+            print(f"  {lg:6s} indexable (fully translated) {n:5d}" + (f": {', '.join(names[:8])}" if n else ""))
+        report_path = site.root / "locales" / "_work" / "index-report.json"
+        report_path.parent.mkdir(parents=True, exist_ok=True)
+        report_path.write_text(json.dumps({clean_path(r): {"pruned": site.is_pruned(r),
+                                                           "indexable": site.index_langs.get(r, []),
+                                                           "coverage": report[r]}
+                                           for r in site.pages}, indent=1), encoding="utf-8")
     for lg in site.locales:
         covs = [report[r][lg] for r in site.pages]
         below = [r for r in site.pages if lg not in site.page_langs[r]]
@@ -1549,6 +1748,11 @@ def cmd_check(site, args):
             for p in d.rglob("*.html"):
                 files.append((lg, p.relative_to(d).as_posix()))
     english_broken = {}
+    noindex_urls = set()
+    for rel in site.prune_extra:
+        txt = (site.root / rel).read_text(encoding="utf-8")
+        if "noindex" in " ".join(m.group(0).lower() for m in ROBOTS_RE.finditer(txt)):
+            noindex_urls.add(site.url(rel, SOURCE))
     for lg, rel in files:
         path = site.root / rel if lg == SOURCE else site.root / lg / rel
         soup = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
@@ -1564,7 +1768,17 @@ def cmd_check(site, args):
                 errors.append(f"{lg}/{rel}: canonical {canon} != {want}")
         alts = {link.get("hreflang"): link.get("href") for link in soup.find_all("link")
                 if "alternate" in (link.get("rel") or []) and link.has_attr("hreflang")}
-        if not is_404:
+        robots = " ".join((m.get("content") or "").lower() for m in soup.find_all("meta")
+                          if (m.get("name") or "").lower() == "robots")
+        if "noindex" in robots:
+            noindex_urls.add(url_here)
+            if alts:
+                errors.append(f"{lg}/{rel}: noindex page carries hreflang")
+            if robots.count("index") > 1:
+                errors.append(f"{lg}/{rel}: conflicting robots meta ({robots})")
+        elif not is_404 and not alts and site.index_cfg is not None:
+            pass  # the only indexable version of this page: no hreflang needed
+        elif not is_404:
             if alts.get(LOCALES[lg]["hreflang"]) != url_here:
                 errors.append(f"{lg}/{rel}: no self hreflang (got {alts.get(LOCALES[lg]['hreflang'])})")
             if alts.get("x-default") != site.url(rel, SOURCE):
@@ -1611,6 +1825,8 @@ def cmd_check(site, args):
             parts = urlsplit(html.unescape(loc))
             if parts.netloc == site.host and not _exists(site, parts.path or "/", redirects):
                 errors.append(f"sitemap: {loc} has no file")
+            if html.unescape(loc) in noindex_urls:
+                errors.append(f"sitemap: {loc} is noindex")
     count = git_file_count(site.root)
     if count is not None and count >= PAGES_FILE_LIMIT:
         errors.append(f"{count} files exceeds the Cloudflare Pages limit")

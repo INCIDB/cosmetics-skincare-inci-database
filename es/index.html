@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="2VE0Ll5xPaIkGjSTkvTenDhcKRLJGPFgVqekvGOIw-4" name="google-site-verification"/>
 <title>INCIDB — Base de datos INCI de cosmética para desarrolladores</title>
-<meta content="20.435 productos, 46.013 nombres INCI canónicos, 382.797 vínculos de composición; CosIng en el 85,4% de las apariciones; tablas de alérgenos de fragancia de la UE y de los anexos II–VI. $79; $149 con el MFDS de Corea del Sur." name="description"/>
+<meta content="Base de datos INCI: 20.435 productos cosméticos, 46.013 nombres INCI canónicos, CosIng, tablas UE de alérgenos y anexos II–VI. CSV + Parquet, $79." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://incidb.dataengineered.io/es/" rel="canonical"/>
 <!-- i18n:alternates -->
@@ -24,6 +24,7 @@
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="pt_BR">
 <script src="/i18n/i18n.js?v=5" defer></script>
+<script src="/i18n/attribution.js?v=1" defer></script>
 <!-- /i18n:alternates -->
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <!-- OpenGraph Meta Tags -->
@@ -52,9 +53,16 @@
     "name": "INCIDB, base de datos INCI de cuidado de la piel y cosmética",
     "description": "Instantánea relacional normalizada de las etiquetas de ingredientes cosméticos: 20.435 productos, 6.542 marcas, 46.013 nombres INCI canónicos distintos, 382.797 vínculos ordenados de composición producto-ingrediente y un mapa de nombres de 79.047 filas de texto bruto a nombre canónico. Datos de producto de Open Beauty Facts (ODbL); enriquecimiento de ingredientes (funciones, números CAS y CE, descripciones químicas, pertenencia a los anexos II-VI) unido por nombre canónico exacto al inventario CosIng de la Comisión Europea. Capa regulatoria de la UE: fragrance_allergens (la lista de etiquetado del anexo III del Reglamento (UE) 2023/1545, con umbrales y fechas de transición) y regulatory_status (entradas de los anexos II-VI con sus condiciones textuales). Las columnas son NULL cuando la fuente no aporta valor.",
     "url": "https://incidb.dataengineered.io/es/",
+    "sameAs": [
+      "https://www.kaggle.com/datasets/dataengineered/incidb-skincare-and-cosmetics-inci-formulations",
+      "https://huggingface.co/datasets/Ichlibitiche/incidb-skincare-free-sample",
+      "https://incidb.dataengineered.io/"
+    ],
     "version": "2026.10",
+    "dateModified": "2026-10-10",
     "license": "https://opendatacommons.org/licenses/odbl/1-0/",
     "isBasedOn": "https://world.openbeautyfacts.org/",
+    "isAccessibleForFree": false,
     "keywords": [
       "base de datos de cuidado de la piel",
       "base de datos de cosméticos",
@@ -67,14 +75,18 @@
     ],
     "creator": {
       "@type": "Organization",
-      "name": "INCIDB",
-      "url": "https://incidb.dataengineered.io/es/",
-      "logo": "https://incidb.dataengineered.io/favicon.svg",
+      "name": "DataEngineered",
+      "url": "https://dataengineered.io",
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "customer support",
         "email": "incidb@dataengineered.io"
       }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "DataEngineered",
+      "url": "https://dataengineered.io"
     },
     "distribution": [
       {
@@ -84,22 +96,90 @@
         "contentUrl": "https://incidb.dataengineered.io/samples/incidb_free_samples.zip"
       }
     ],
-    "variableMeasured": [
-      "Canonical INCI name",
-      "Raw label token to canonical name mapping method",
-      "CosIng functional categories",
-      "CAS registry number (from CosIng)",
-      "EC number (from CosIng)",
-      "CosIng chemical description",
-      "EU Annex II-VI membership",
-      "EU Annex III fragrance allergen flag",
-      "EU Annex II-VI regulatory status (CosIng)",
-      "Comedogenic rating (authored subset)",
-      "Fungal-acne trigger flag (rule-derived)",
-      "Label position index"
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "INCIDB Complete",
+        "price": "79.00",
+        "priceCurrency": "USD",
+        "url": "https://buy.stripe.com/3cIfZi5t6fzwazV1E43840g?client_reference_id=incidb_es_home"
+      },
+      {
+        "@type": "Offer",
+        "name": "INCIDB Korea",
+        "price": "149.00",
+        "priceCurrency": "USD",
+        "url": "https://buy.stripe.com/eVq6oIg7K1IG4bxeqQ3840k?client_reference_id=incidb_es_home"
+      }
     ],
-    "inLanguage": "es",
-    "sameAs": "https://incidb.dataengineered.io/"
+    "variableMeasured": [
+      {
+        "@type": "PropertyValue",
+        "name": "inci_name",
+        "description": "Nombre INCI canónico; cada token bruto de la etiqueta que se resolvió en él figura en ingredient_name_map."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "method",
+        "description": "Cómo se resolvió un token bruto de la etiqueta en su nombre canónico (exact, cleaned, typo map, percent-stripped, parenthesis-stripped, synonym map, slash variant, split o unresolved)."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "confidence",
+        "description": "Confianza asociada al método de resolución."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "functions",
+        "description": "Categorías funcionales de CosIng, multivalor y separadas por punto y coma."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "cas_number",
+        "description": "Número de registro CAS, tomado solo de CosIng."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "ec_number",
+        "description": "Número CE, tomado de CosIng."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "chemical_description",
+        "description": "Texto de descripción química o IUPAC de CosIng."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "annex_ii … annex_vi",
+        "description": "Pertenencia a los anexos II a VI del Reglamento de Cosméticos de la UE, según CosIng; NULL cuando no hay coincidencia en CosIng."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "is_common_allergen",
+        "description": "Indicador de los alérgenos de fragancia del anexo III de la UE del Reglamento (UE) 2023/1545."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "comedogenic_rating",
+        "description": "Valoración en la escala 0-5 para los ingredientes que cubre el artículo citado; NULL en los demás."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "is_fungal_acne_trigger",
+        "description": "Indicador derivado de reglas; NULL donde la regla no era aplicable."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "position_index",
+        "description": "Posición del ingrediente en la etiqueta del producto, con índice desde 1."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "status",
+        "description": "Estado regulatorio de la UE según los anexos II-VI por ingrediente y entrada de lista, a partir de las exportaciones de CosIng."
+      }
+    ],
+    "inLanguage": "es"
   },
   {
     "@context": "https://schema.org",
@@ -272,7 +352,31 @@
       "name": "¿De dónde proceden los índices comedogénicos y los indicadores de acné fúngico?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "142 ingredientes tienen un índice comedogénico en la escala 0-5, transcrito de la Tabla I de Fulton JE Jr., J Soc Cosmet Chem 1989;40:321-333; todos los demás ingredientes son NULL. El indicador de acné fúngico no es una propiedad medida: es una heurística derivada de reglas que abarca los ácidos grasos C11-C24 y sus ésteres y los polisorbatos 20/40/60/80, aplicada solo a ingredientes con coincidencia en CosIng, y que produce 277 indicadores. Se basa en la dependencia lipídica de Malassezia (DOI 10.3389/fcimb.2020.00112; ventana de longitud de cadena según DOI 10.1093/femsyr/foaf043)."
+        "text": "142 ingredientes tienen una valoración comedogénica en la escala 0-5, transcrita de la Tabla I de Fulton JE Jr., J Soc Cosmet Chem 1989;40:321-333; todos los demás ingredientes son NULL. El indicador de acné fúngico no es una propiedad medida: es una heurística derivada de reglas que abarca los ácidos grasos C11-C24 y sus ésteres y los polisorbatos 20/40/60/80, aplicada solo a ingredientes con coincidencia en CosIng, y produce 277 indicadores. Su base es la dependencia lipídica de Malassezia (DOI 10.3389/fcimb.2020.00112, ventana de longitud de cadena según DOI 10.1093/femsyr/foaf043). Úsalo como filtro, no como hallazgo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué contiene la muestra gratuita y en qué se diferencia del snapshot completo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Las mismas siete tablas y las mismas columnas, en CSV y Parquet: 200 productos con sus marcas, sus 1.123 ingredientes referenciados, todos sus enlaces de composición y las filas del mapa de nombres de sus propios tokens de etiqueta. Un producto es elegible cuando al menos el 80% de sus ingredientes enlazados tiene coincidencia en CosIng, y la selección es una muestra aleatoria con semilla de ese conjunto, por lo que la muestra se ve mejor que la media del corpus. Planifica con las cifras de todo el corpus de esta página, no con la muestra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué licencia se aplica y puedo usar los datos con fines comerciales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los datos de productos, marcas y composición proceden de Open Beauty Facts bajo la Open Database License (ODbL) v1.0: se pueden usar y redistribuir libremente, también con fines comerciales, con atribución a los colaboradores de Open Beauty Facts y la obligación de compartir igual cualquier base de datos derivada que se redistribuya. El enriquecimiento de ingredientes contiene datos de la base de datos CosIng de la Comisión Europea, reutilizados con atribución. La compra paga la normalización, la unión, la medición y la entrega, no derechos exclusivos sobre los datos. Los indicadores y las valoraciones son informativos, no asesoramiento médico, de seguridad ni jurídico."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se entregan los datos y es una suscripción?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El pago se realiza en una página de Stripe (tarjeta, Apple Pay o Google Pay), seguido de una descarga inmediata. INCIDB Complete es un archivo con las siete tablas en CSV y Parquet, build_report.json, el diccionario de datos y la licencia. INCIDB Korea entrega dos archivos de la misma edición, porque sus enlaces se unen a los identificadores de ingredientes de esa edición. Ambas son compras de pago único del snapshot 2026.10, no una suscripción."
       }
     }
   ],
@@ -454,6 +558,27 @@
 </div>
 </div>
 </section>
+<!-- What the dataset is, and who it is for -->
+<section class="section" id="overview">
+<div class="container">
+<div class="section-header">
+<div class="section-eyebrow">El conjunto de datos</div>
+<h2 class="section-title">Qué es INCIDB y para quién es</h2>
+</div>
+<div style="max-width: 820px; color: var(--text-secondary); font-size: 0.98rem; line-height: 1.75;">
+<p style="margin-bottom: 1rem;">INCIDB es un snapshot relacional de lo que está impreso en las etiquetas de ingredientes de cosméticos y productos para el cuidado de la piel. La lista de ingredientes del envase de cada producto, procedente de Open Beauty Facts, se divide en tokens; cada token se resuelve en un nombre INCI canónico mediante un método explícito y ordenado, y los nombres canónicos se unen por nombre exacto al inventario CosIng de la Comisión Europea para obtener categorías funcionales, números CAS y CE, descripciones químicas y pertenencia a los anexos II–VI. Una capa regulatoria de la UE añade la lista de etiquetado de alérgenos de fragancia del anexo III del Reglamento (UE) 2023/1545, con sus umbrales y fechas de transición, y una fila por ingrediente y entrada de lista de los anexos II–VI con las condiciones textuales. Cuando una fuente no tiene valor, la columna es <code>NULL</code>: nada se infiere, se rellena ni se asigna por defecto.</p>
+<p style="margin-bottom: 0.75rem;">Está pensado para equipos que necesitan datos de ingredientes que puedan consultar, unir y auditar sin conexión, en lugar de un sitio web de consulta:</p>
+<ul style="margin: 0 0 1rem 1.25rem; display: grid; gap: 0.5rem;">
+<li><strong style="color: var(--text-primary);">Equipos de ML y NLP</strong> que entrenan modelos de normalización de ingredientes: <code>ingredient_name_map</code> empareja cada token bruto de la etiqueta con su nombre canónico, el método de resolución y una confianza.</li>
+<li><strong style="color: var(--text-primary);">Apps de escaneo de ingredientes</strong>: resuelve una etiqueta escaneada en nombres canónicos y muestra las funciones de CosIng y los indicadores de alérgenos del anexo III de la UE para las posiciones que puedas resolver.</li>
+<li><strong style="color: var(--text-primary);">Modelos de formulación y de recomendación</strong>: los enlaces de composición ordenados proporcionan vectores de composición ponderados por posición para cada producto del corpus.</li>
+<li><strong style="color: var(--text-primary);">Enriquecimiento para retail y marketplaces</strong>: añade funciones y restricciones a las páginas de producto, con <code>NULL</code> donde no se sabe nada en lugar de una suposición.</li>
+<li><strong style="color: var(--text-primary);">Analistas de cumplimiento normativo e investigadores</strong> que realizan auditorías masivas de los anexos de la UE: filas de estado de los anexos II–VI por ingrediente con sus condiciones, más el registro de auditoría de bruto a canónico sobre el que se construyó la unión.</li>
+</ul>
+<p>No es una evaluación de seguridad, una referencia médica ni asesoramiento jurídico. Los indicadores y las valoraciones son informativos, y la ausencia de una fila regulatoria no es un estado.</p>
+</div>
+</div>
+</section>
 <!-- Measured coverage: the honest centrepiece -->
 <section class="section" id="coverage">
 <div class="container">
@@ -496,6 +621,65 @@
 <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.65; margin: 0;">Una heurística derivada de reglas, no una propiedad medida: ácidos grasos C11–C24 y sus ésteres, y polisorbatos 20/40/60/80, aplicada solo a ingredientes con coincidencia en CosIng. Base: DOI 10.3389/fcimb.2020.00112 y DOI 10.1093/femsyr/foaf043.</p>
 </div>
 </div>
+</div>
+</section>
+<!-- Tables, row counts and key fields (from DATA_DICTIONARY.md) -->
+<section class="section" id="fields">
+<div class="container">
+<div class="section-header">
+<div class="section-eyebrow">Esquema</div>
+<h2 class="section-title">Siete tablas, recuentos de filas y campos clave</h2>
+<p style="color: var(--text-secondary); margin-top: 0.5rem; max-width: 780px;">Cada archivo contiene las mismas siete tablas en CSV UTF-8 delimitado por barras verticales y en Apache Parquet con columnas idénticas, además de <code>build_report.json</code> (tasas de relleno por columna, recuentos de valores distintos y el SHA-256 de cada archivo fuente), el diccionario de datos y la licencia.</p>
+</div>
+<div class="table-container" style="overflow-x: auto; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
+<thead>
+<tr style="border-bottom: 1px solid var(--border-subtle);">
+<th style="padding: 0.9rem 1.1rem; text-align: left; font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; color: var(--accent-cyan);">Tabla</th>
+<th style="padding: 0.9rem 1.1rem; text-align: right; font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; color: var(--accent-cyan);">Filas</th>
+<th style="padding: 0.9rem 1.1rem; text-align: left; font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; color: var(--accent-cyan);">Una fila por</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.85rem 1.1rem;"><code>products</code></td><td style="padding: 0.85rem 1.1rem; text-align: right; font-family: var(--font-mono);">20.435</td><td style="padding: 0.85rem 1.1rem;">Producto de Open Beauty Facts con una lista de ingredientes utilizable</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.85rem 1.1rem;"><code>brands</code></td><td style="padding: 0.85rem 1.1rem; text-align: right; font-family: var(--font-mono);">6.542</td><td style="padding: 0.85rem 1.1rem;">Nombre de la marca tal como figura en Open Beauty Facts</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.85rem 1.1rem;"><code>ingredients</code></td><td style="padding: 0.85rem 1.1rem; text-align: right; font-family: var(--font-mono);">46.013</td><td style="padding: 0.85rem 1.1rem;">Nombre INCI canónico distinto, con sus columnas de CosIng cuando hubo coincidencia</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.85rem 1.1rem;"><code>product_ingredients</code></td><td style="padding: 0.85rem 1.1rem; text-align: right; font-family: var(--font-mono);">382.797</td><td style="padding: 0.85rem 1.1rem;">Ingrediente en la etiqueta de un producto, con su posición</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.85rem 1.1rem;"><code>ingredient_name_map</code></td><td style="padding: 0.85rem 1.1rem; text-align: right; font-family: var(--font-mono);">79.047</td><td style="padding: 0.85rem 1.1rem;">Token bruto de la etiqueta y el nombre canónico en el que se resolvió</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.85rem 1.1rem;"><code>fragrance_allergens</code></td><td style="padding: 0.85rem 1.1rem; text-align: right; font-family: var(--font-mono);">277</td><td style="padding: 0.85rem 1.1rem;">Nombre legal del anexo III y coincidencia en INCIDB; los nombres sin coincidencia también tienen una fila</td></tr>
+<tr><td style="padding: 0.85rem 1.1rem;"><code>regulatory_status</code></td><td style="padding: 0.85rem 1.1rem; text-align: right; font-family: var(--font-mono);">641</td><td style="padding: 0.85rem 1.1rem;">Ingrediente, jurisdicción y entrada de lista de los anexos II–VI; nunca hay una fila de «no listado»</td></tr>
+</tbody>
+</table>
+</div>
+<h3 style="font-size: 1.15rem; margin: 2rem 0 0.75rem;">Campos clave</h3>
+<p style="color: var(--text-secondary); max-width: 780px; margin-bottom: 1rem;">Una selección breve. La referencia completa de columnas, con tipos, fuentes y notas de método, está en la <a href="/es/schema" style="color: var(--accent-blue);">página del esquema de datos</a>.</p>
+<div class="table-container" style="overflow-x: auto; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.92rem;">
+<thead>
+<tr style="border-bottom: 1px solid var(--border-subtle);">
+<th style="padding: 0.9rem 1.1rem; text-align: left; font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; color: var(--accent-cyan);">Campo</th>
+<th style="padding: 0.9rem 1.1rem; text-align: left; font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; color: var(--accent-cyan);">Fuente</th>
+<th style="padding: 0.9rem 1.1rem; text-align: left; font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; color: var(--accent-cyan);">Qué contiene</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>products.raw_ingredient_text</code></td><td style="padding: 0.8rem 1.1rem;">Open Beauty Facts</td><td style="padding: 0.8rem 1.1rem;">La lista de ingredientes del envase sin procesar, conservada textualmente para que puedas rehacer el análisis</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>products.barcode_ean</code></td><td style="padding: 0.8rem 1.1rem;">Open Beauty Facts</td><td style="padding: 0.8rem 1.1rem;">Código de barras GTIN / EAN</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>ingredients.inci_name</code></td><td style="padding: 0.8rem 1.1rem;">Canonicalización</td><td style="padding: 0.8rem 1.1rem;">El nombre canónico; cada token bruto que se resolvió en él figura en el mapa de nombres</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>ingredients.functions</code></td><td style="padding: 0.8rem 1.1rem;">CosIng</td><td style="padding: 0.8rem 1.1rem;">Categorías funcionales de CosIng, multivalor y separadas por punto y coma</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>ingredients.cas_number</code>, <code>ec_number</code></td><td style="padding: 0.8rem 1.1rem;">CosIng</td><td style="padding: 0.8rem 1.1rem;">Números CAS y CE, tomados solo de CosIng</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>ingredients.is_common_allergen</code></td><td style="padding: 0.8rem 1.1rem;">Anexo III de la UE</td><td style="padding: 0.8rem 1.1rem;">Indicador de los alérgenos de fragancia de la UE; <code>allergen_source</code> nombra la lista</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>ingredients.comedogenic_rating</code></td><td style="padding: 0.8rem 1.1rem;">Autoría propia</td><td style="padding: 0.8rem 1.1rem;">Valoración de un único artículo citado; <code>NULL</code> en todo lo que el artículo no cubre</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>product_ingredients.position_index</code></td><td style="padding: 0.8rem 1.1rem;">Análisis de la etiqueta</td><td style="padding: 0.8rem 1.1rem;">Posición en la etiqueta, contigua por producto; un valor menor significa declarado antes</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>ingredient_name_map.method</code>, <code>confidence</code></td><td style="padding: 0.8rem 1.1rem;">Canonicalización</td><td style="padding: 0.8rem 1.1rem;">Cómo se resolvió cada token bruto y la confianza asociada a ese método</td></tr>
+<tr style="border-bottom: 1px solid var(--border-subtle);"><td style="padding: 0.8rem 1.1rem;"><code>fragrance_allergens.placing_on_market_until</code></td><td style="padding: 0.8rem 1.1rem;">Anexo III de la UE</td><td style="padding: 0.8rem 1.1rem;">Fin del periodo transitorio para introducir en el mercado productos no conformes, en las entradas que lo tienen</td></tr>
+<tr><td style="padding: 0.8rem 1.1rem;"><code>regulatory_status.status</code>, <code>condition_text</code></td><td style="padding: 0.8rem 1.1rem;">Exportaciones de anexos de CosIng</td><td style="padding: 0.8rem 1.1rem;">Prohibido, restringido o permitido con condiciones, y las condiciones de la entrada textualmente</td></tr>
+</tbody>
+</table>
+</div>
+<p style="color: var(--text-secondary); margin-top: 1.25rem; max-width: 820px; font-size: 0.95rem; line-height: 1.7;">
+<strong style="color: var(--text-primary);">Edición y fecha de actualización:</strong> esta página describe el snapshot 2026.10, generado el 10 de oct. de 2026 (la marca <code>generated_at</code> de su <code>build_report.json</code>). Dos columnas están presentes pero vacías en este snapshot y no deben usarse: <code>ingredients.cosing_update_date</code> (la exportación de CosIng utilizada no incluye fecha de actualización) y <code>product_ingredients.concentration_percentage</code> (las etiquetas casi nunca declaran porcentajes).
+            </p>
 </div>
 </section>
 <!-- Interactive Query Explorer -->
@@ -596,6 +780,7 @@
 <h2 class="section-title">INCIDB Complete · <span translate="no">INCIDB Korea</span></h2>
 <p style="color: var(--text-secondary); margin-top: 0.5rem;">Los datos son abiertos (ODbL). Lo que pagas es la normalización, la canonicalización, la unión, la medición y la entrega inmediata.</p>
 <p style="color: var(--text-secondary); margin-top: 0.5rem;">La capa de la UE forma parte de INCIDB Complete. <span translate="no">INCIDB Korea</span> añade la capa del MFDS de Corea del Sur, un análisis aparte de un texto legal distinto, y siempre se entrega junto con INCIDB Complete de la misma edición, porque sus vínculos se unen a los identificadores de ingredientes de esa edición.</p>
+<p style="color: var(--text-secondary); margin-top: 0.5rem;">Ambas son compras de pago único del snapshot 2026.10, no una suscripción. Evalúa primero la muestra gratuita: tiene las mismas tablas, columnas y valores <code>NULL</code>.</p>
 </div>
 <div class="pricing-grid" style="max-width: 1180px; margin: 0 auto;">
 <!-- Free Sample -->
@@ -660,19 +845,31 @@
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; max-width: 1100px; margin: 0 auto;">
 <div style="background: var(--bg-card); padding: 1.75rem; border-radius: 12px; border: 1px solid var(--border-subtle);">
 <h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.75rem; font-family: var(--font-heading);">¿Qué parte de los datos de ingredientes está realmente enriquecida?</h3>
-<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">Dos cifras, ambas publicadas arriba. CosIng coincide con 12,2% de los 46.013 nombres canónicos distintos, pero con 85,4% de las 382.797 apariciones de ingredientes en etiquetas; funciones 12,0% / 84,3%; CAS 9,0% / 78,8%. La cola larga de nombres distintos está formada por variantes botánicas, grafías en varios idiomas y términos de marketing que ningún inventario incluye.</p>
+<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">Dos cifras, ambas publicadas. CosIng coincide con 12,2% de los 46.013 nombres INCI canónicos distintos, pero con 85,4% de las 382.797 apariciones de ingredientes en las etiquetas de productos. Las funciones CosIng están presentes en el 12,0% de los nombres y el 84,3% de las apariciones en etiquetas; los números CAS, en el 9,0% de los nombres y el 78,8% de las apariciones. La cola larga de nombres distintos está formada por variantes botánicas, grafías en varios idiomas y términos de marketing que ningún inventario regulatorio incluye; los huecos de una etiqueta real los ocupan de forma abrumadora ingredientes que CosIng sí cubre.</p>
 </div>
 <div style="background: var(--bg-card); padding: 1.75rem; border-radius: 12px; border: 1px solid var(--border-subtle);">
-<h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.75rem; font-family: var(--font-heading);">¿Cómo se convierten los tokens originales de etiqueta en nombres canónicos?</h3>
-<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">Mediante un procedimiento explícito y ordenado: decodificación de entidades, eliminación de caracteres, compactación de espacios, conversión a mayúsculas y, después, coincidencia exacta, coincidencia tras limpieza, mapa de erratas, eliminación de porcentajes, eliminación de paréntesis, mapa de sinónimos, variante con barra y división de palabras concatenadas solo cuando ambas mitades coinciden. Los tokens que ningún método resuelve se vuelven a dividir mediante reglas explícitas en nombres reconocidos más texto <code>unresolved_residual</code>; nada es aproximado. Todo lo que no supera ninguno de estos pasos se registra como <code>unresolved</code>, nunca se adivina. El método por token se entrega como la tabla <code>ingredient_name_map</code>.</p>
+<h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.75rem; font-family: var(--font-heading);">¿Cómo se convierten los tokens originales de etiqueta en nombres INCI canónicos?</h3>
+<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">Mediante un procedimiento explícito y ordenado: decodificación de entidades HTML, eliminación de caracteres, compactación de espacios y conversión a mayúsculas; después, coincidencia exacta con el inventario, coincidencia tras limpieza, un pequeño mapa de erratas con fuentes citadas, eliminación de porcentajes, eliminación de paréntesis, un mapa de sinónimos, separación de variantes con barra y división de palabras concatenadas solo cuando ambas mitades coinciden con el inventario. Los tokens que ningún método resuelve se vuelven a dividir mediante reglas explícitas en nombres reconocidos más texto unresolved_residual; nada es aproximado. Todo lo que no supera ninguno de estos pasos se conserva literalmente y se registra como sin resolver en lugar de adivinarse. El método utilizado para cada token se entrega como la tabla ingredient_name_map de 79.047 filas, de modo que cada decisión es auditable.</p>
 </div>
 <div style="background: var(--bg-card); padding: 1.75rem; border-radius: 12px; border: 1px solid var(--border-subtle);">
 <h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.75rem; font-family: var(--font-heading);">¿De qué lista de alérgenos proceden los indicadores?</h3>
-<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">Una sola lista: los alérgenos de fragancia del anexo III de la UE (Reglamento (CE) 1223/2009, modificado por el Reglamento (UE) 2023/1545), cotejados por nombre INCI exacto, luego por el nombre colectivo de etiqueta que prescribe el Reglamento, y por último por número CAS solo en sustancias químicamente definidas; 120 nombres marcados, con <code>allergen_source</code> registrando la lista; 47,3% de los productos llevan al menos uno (alrededor de 2,3% de los productos listan los ingredientes como texto sin dividir, que los indicadores de alérgenos no alcanzan). La FDA de EE. UU. aún no ha publicado su lista de alérgenos de fragancia de MoCRA, por lo que este conjunto de datos no incluye ningún indicador estadounidense.</p>
+<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">Una sola lista: los alérgenos de fragancia del anexo III del Reglamento de Cosméticos de la UE (Reglamento (CE) 1223/2009, modificado por el Reglamento (UE) 2023/1545), cotejados por nombre INCI exacto, luego por el nombre colectivo de etiqueta que prescribe el Reglamento, y por último por número CAS solo en sustancias químicamente definidas. Hay 120 nombres marcados y allergen_source registra la lista; 47,3% de los productos llevan al menos uno (alrededor de 2,3% de los productos listan los ingredientes como texto sin dividir, que los indicadores de alérgenos no alcanzan). La FDA de EE. UU. aún no ha publicado su lista de alérgenos de fragancia de MoCRA, por lo que este conjunto de datos no incluye ningún indicador estadounidense.</p>
 </div>
 <div style="background: var(--bg-card); padding: 1.75rem; border-radius: 12px; border: 1px solid var(--border-subtle);">
 <h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.75rem; font-family: var(--font-heading);">¿De dónde proceden los índices comedogénicos y los indicadores de acné fúngico?</h3>
-<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">142 ingredientes calificados 0–5, transcritos de la Tabla I de Fulton JE Jr., J Soc Cosmet Chem 1989;40:321–333; <code>NULL</code> en los demás. El indicador de acné fúngico es una heurística derivada de reglas, no una propiedad medida: ácidos grasos C11–C24 y sus ésteres más polisorbatos 20/40/60/80, aplicada solo a ingredientes con coincidencia en CosIng, con 277 indicadores. Úsalo como filtro, no como hallazgo.</p>
+<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">142 ingredientes tienen una valoración comedogénica en la escala 0-5, transcrita de la Tabla I de Fulton JE Jr., J Soc Cosmet Chem 1989;40:321-333; todos los demás ingredientes son NULL. El indicador de acné fúngico no es una propiedad medida: es una heurística derivada de reglas que abarca los ácidos grasos C11-C24 y sus ésteres y los polisorbatos 20/40/60/80, aplicada solo a ingredientes con coincidencia en CosIng, y produce 277 indicadores. Su base es la dependencia lipídica de Malassezia (DOI 10.3389/fcimb.2020.00112, ventana de longitud de cadena según DOI 10.1093/femsyr/foaf043). Úsalo como filtro, no como hallazgo.</p>
+</div>
+<div style="background: var(--bg-card); padding: 1.75rem; border-radius: 12px; border: 1px solid var(--border-subtle);">
+<h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.75rem; font-family: var(--font-heading);">¿Qué contiene la muestra gratuita y en qué se diferencia del snapshot completo?</h3>
+<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">Las mismas siete tablas y las mismas columnas, en CSV y Parquet: 200 productos con sus marcas, sus 1.123 ingredientes referenciados, todos sus enlaces de composición y las filas del mapa de nombres de sus propios tokens de etiqueta. Un producto es elegible cuando al menos el 80% de sus ingredientes enlazados tiene coincidencia en CosIng, y la selección es una muestra aleatoria con semilla de ese conjunto, por lo que la muestra se ve mejor que la media del corpus. Planifica con las cifras de todo el corpus de esta página, no con la muestra.</p>
+</div>
+<div style="background: var(--bg-card); padding: 1.75rem; border-radius: 12px; border: 1px solid var(--border-subtle);">
+<h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.75rem; font-family: var(--font-heading);">¿Qué licencia se aplica y puedo usar los datos con fines comerciales?</h3>
+<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">Los datos de productos, marcas y composición proceden de Open Beauty Facts bajo la Open Database License (ODbL) v1.0: se pueden usar y redistribuir libremente, también con fines comerciales, con atribución a los colaboradores de Open Beauty Facts y la obligación de compartir igual cualquier base de datos derivada que se redistribuya. El enriquecimiento de ingredientes contiene datos de la base de datos CosIng de la Comisión Europea, reutilizados con atribución. La compra paga la normalización, la unión, la medición y la entrega, no derechos exclusivos sobre los datos. Los indicadores y las valoraciones son informativos, no asesoramiento médico, de seguridad ni jurídico.</p>
+</div>
+<div style="background: var(--bg-card); padding: 1.75rem; border-radius: 12px; border: 1px solid var(--border-subtle);">
+<h3 style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.75rem; font-family: var(--font-heading);">¿Cómo se entregan los datos y es una suscripción?</h3>
+<p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">El pago se realiza en una página de Stripe (tarjeta, Apple Pay o Google Pay), seguido de una descarga inmediata. INCIDB Complete es un archivo con las siete tablas en CSV y Parquet, build_report.json, el diccionario de datos y la licencia. INCIDB Korea entrega dos archivos de la misma edición, porque sus enlaces se unen a los identificadores de ingredientes de esa edición. Ambas son compras de pago único del snapshot 2026.10, no una suscripción.</p>
 </div>
 </div>
 </div>

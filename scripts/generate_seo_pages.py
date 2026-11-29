@@ -1024,13 +1024,14 @@ def generate_hub(hub_key, hub_name, hub_file, ing_list, claims):
                   ('<span style="font-family: \'JetBrains Mono\', monospace; font-size: 0.75rem; '
                    'color: #475569;">no CAS in CosIng</span>')
 
+        # h2, not h3: the hub page has no other h2, so an h3 card title skipped a level after the h1.
         cards += f"""
         <a href="/landing/{item['filename'][:-5]}" style="display: block; background: #161922; border: 1px solid #232838; border-radius: 10px; padding: 1.25rem; text-decoration: none;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
                 {cas_tag}
                 {flag_tag}
             </div>
-            <h3 translate="no" style="font-size: 1.05rem; color: #F8FAFC; margin-bottom: 0.35rem;">{e(inci)}</h3>
+            <h2 translate="no" style="font-size: 1.05rem; color: #F8FAFC; margin-bottom: 0.35rem;">{e(inci)}</h2>
             <div translate="no" style="font-size: 0.8rem; color: #94A3B8;">{e(functions)}</div>
         </a>
         """

@@ -1,0 +1,134 @@
+# English URL paths that stay indexable; every other page matched by "prune" in
+# i18n.config.json is published as noindex, follow and left out of the sitemap.
+# Built 2026-11-28 from Search Console (sc-domain:dataengineered.io, 16 months):
+# pages with 1+ click or 30+ impressions (a localized URL keeps its English page),
+# plus home, documentation, guides and hubs. Add a path here to re-index a page.
+
+# home, documentation, guides, hubs
+/
+/documentation
+/schema
+/eu-fragrance-allergens/
+/stats/
+
+# Search Console demand (clicks / impressions, locales that had it)
+/landing/sodium_lauryl_sulfate                               # 2 / 364
+/landing/aqua                                                # 2 / 275 (es)
+/landing/ceratonia_siliqua_gum                               # 2 / 8
+/landing/glycerin                                            # 1 / 252
+/landing/decyl_glucoside                                     # 1 / 126 (fr)
+/landing/silica                                              # 1 / 116 (es)
+/landing/hydrolyzed_wheat_protein                            # 1 / 111
+/landing/citric_acid                                         # 1 / 101
+/landing/hexamethylindanopyran                               # 1 / 89 (es)
+/landing/menthol                                             # 1 / 70
+/landing/caffeine                                            # 1 / 58 (es)
+/landing/coco_glucoside                                      # 1 / 58
+/landing/biotin                                              # 1 / 41
+/landing/1_2_hexanediol                                      # 1 / 36
+/landing/ethylene_propylene_styrene_copolymer                # 1 / 36
+/landing/sodium_levulinate                                   # 1 / 34
+/landing/honey                                               # 1 / 31
+/landing/diglycerin                                          # 1 / 29
+/landing/amyl_cinnamal                                       # 1 / 22
+/landing/ceramide_ns                                         # 1 / 20
+/landing/ci_77491                                            # 1 / 20
+/landing/cannabis_sativa_seed_oil                            # 1 / 18 (es)
+/landing/ci_15850                                            # 1 / 17
+/landing/citrus_limon_peel_oil                               # 1 / 14
+/landing/dehydroacetic_acid                                  # 1 / 13
+/landing/hydroxypropylgluconamide                            # 1 / 11 (es)
+/landing/quaternium_87                                       # 1 / 11
+/landing/hc_blue_no_16                                       # 1 / 10
+/landing/sodium_c14_16_olefin_sulfonate                      # 1 / 10
+/landing/dimethyl_isosorbide                                 # 1 / 9
+/landing/isopropyl_myristate                                 # 1 / 9
+/landing/persea_gratissima_oil                               # 1 / 9 (es)
+/landing/iodopropynyl_butylcarbamate                         # 1 / 8
+/landing/malic_acid                                          # 1 / 8
+/landing/methyl_salicylate                                   # 1 / 8
+/landing/lauroyl_lysine                                      # 1 / 6
+/landing/triacontanyl_pvp                                    # 1 / 6 (es)
+/landing/isosorbide_dicaprylate_caprate                      # 1 / 5
+/landing/algin                                               # 1 / 4 (pt-br)
+/landing/allantoin                                           # 1 / 4 (fr)
+/landing/argania_spinosa_kernel_oil                          # 1 / 4 (de)
+/landing/ci_74260                                            # 1 / 4
+/landing/prunus_armeniaca_seed_powder                        # 1 / 4 (es)
+/landing/silicone_quaternium_17                              # 1 / 4 (es)
+/landing/cetrimonium_chloride                                # 1 / 3 (pt-br)
+/landing/ethylenediamine_stearyl_dimer_dilinoleate_copolymer # 1 / 3
+/landing/hamamelis_virginiana_leaf_extract                   # 1 / 3
+/landing/propolis_cera                                       # 1 / 3
+/landing/c10_18_triglycerides                                # 1 / 2 (fr)
+/landing/citrus_aurantium_amara_flower_extract               # 1 / 2
+/landing/ethanolamine                                        # 1 / 2
+/landing/magnesium_oxide                                     # 1 / 2
+/landing/polyethylene_terephthalate                          # 1 / 1 (pt-br)
+/landing/sodium_phytate                                      # 1 / 1
+/landing/trisodium_ethylenediamine_disuccinate               # 1 / 1 (de)
+/landing/skin_conditioning                                   # 0 / 499
+/landing/homosalate                                          # 0 / 231
+/landing/surfactants_cleansing                               # 0 / 177
+/landing/benzyl_alcohol                                      # 0 / 165
+/landing/alpha_terpinene                                     # 0 / 126
+/landing/tetramethyl_acetyloctahydronaphthalenes             # 0 / 124
+/landing/propylene_glycol                                    # 0 / 122
+/landing/cetearyl_alcohol                                    # 0 / 114
+/landing/parfum                                              # 0 / 111
+/landing/aluminum_hydroxide                                  # 0 / 109
+/landing/eucalyptus_globulus_leaf_oil                        # 0 / 88
+/landing/phenoxyethanol                                      # 0 / 81
+/landing/niacinamide                                         # 0 / 80 (es)
+/landing/terpinolene                                         # 0 / 76
+/landing/caprylic_capric_triglyceride                        # 0 / 71
+/landing/hydrolyzed_keratin                                  # 0 / 70
+/landing/propanediol                                         # 0 / 68 (es)
+/landing/cholesterol                                         # 0 / 65
+/landing/beeswax                                             # 0 / 64
+/landing/sodium_chloride                                     # 0 / 58
+/landing/acrylates_dimethicone_copolymer                     # 0 / 56
+/landing/caprylyl_glycol                                     # 0 / 56
+/landing/tocopherol                                          # 0 / 55
+/landing/helianthus_annuus_seed_oil                          # 0 / 53
+/landing/polysorbate_20                                      # 0 / 51
+/landing/fragrance_colour                                    # 0 / 50
+/landing/sodium_styrene_acrylates_copolymer                  # 0 / 50
+/landing/preservatives                                       # 0 / 49
+/landing/dmdm_hydantoin                                      # 0 / 48
+/landing/hydrated_silica                                     # 0 / 48
+/landing/ceramide_np                                         # 0 / 46
+/landing/phospholipids                                       # 0 / 46
+/landing/triethyl_citrate                                    # 0 / 45
+/landing/fragaria_ananassa_seed_oil                          # 0 / 44
+/landing/hydrogenated_polyisobutene                          # 0 / 44
+/landing/sodium_cocoyl_glutamate                             # 0 / 44
+/landing/tocopheryl_acetate                                  # 0 / 44
+/landing/octyldodecanol                                      # 0 / 43
+/landing/paraffinum_liquidum                                 # 0 / 43
+/landing/sorbic_acid                                         # 0 / 43
+/landing/alcohol_denat                                       # 0 / 41
+/landing/mica                                                # 0 / 41
+/landing/sodium_palm_kernelate                               # 0 / 41 (es)
+/landing/styrene_acrylates_copolymer                         # 0 / 40
+/landing/acrylates_copolymer                                 # 0 / 39
+/landing/citrus_aurantium_dulcis_peel_oil                    # 0 / 39
+/landing/hydrolyzed_soy_protein                              # 0 / 39
+/landing/octocrylene                                         # 0 / 39
+/landing/pentylene_glycol                                    # 0 / 39
+/landing/salicylic_acid                                      # 0 / 39
+/landing/c12_15_alkyl_benzoate                               # 0 / 37
+/landing/magnesium_chloride                                  # 0 / 37
+/landing/ricinus_communis_seed_oil                           # 0 / 36
+/landing/synthetic_beeswax                                   # 0 / 35
+/landing/aloe_barbadensis_leaf_extract                       # 0 / 34
+/landing/butylene_glycol                                     # 0 / 34
+/landing/ethylhexyl_palmitate                                # 0 / 34
+/landing/sodium_methyl_cocoyl_taurate                        # 0 / 34
+/landing/hyaluronic_acid                                     # 0 / 33
+/landing/acrylates_c10_30_alkyl_acrylate_crosspolymer        # 0 / 32
+/landing/panax_ginseng_root_extract                          # 0 / 32
+/landing/dimethicone                                         # 0 / 31
+/landing/ethylhexylglycerin                                  # 0 / 31
+/landing/isononyl_isononanoate                               # 0 / 30
+/landing/isopropyl_alcohol                                   # 0 / 30

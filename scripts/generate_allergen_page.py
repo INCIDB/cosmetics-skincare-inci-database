@@ -38,6 +38,7 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import generate_stats as gs  # noqa: E402
+import seo_common  # noqa: E402
 from section_links import insert as section_links_insert  # noqa: E402
 from stats_common import COPY_JS, STATS_CSS, esc, n, pct, tiles  # noqa: E402
 
@@ -178,10 +179,11 @@ def build_page(s, today=None):
     first = s["rows"][0]
     lo = fmt_pct_value(first["leave_on_pct"])
     ro = fmt_pct_value(first["rinse_off_pct"])
-    title_tag = (f"EU Fragrance Allergens List (Regulation 2023/1545): {s['entries_total']} Annex III Entries, "
-                 "Thresholds & Deadlines | INCIDB")
-    desc = (f"The {s['entries_total']} EU fragrance allergens that must be named on cosmetic labels above {lo} (leave-on) / "
-            f"{ro} (rinse-off), their deadlines, and how often each appears on {n(s['products'])} products.")
+    # Budgeted like the generated landing pages (seo_common.fit_title / fit_desc, TITLE_MAX / DESC_MAX).
+    title_tag = seo_common.fit_title("EU Fragrance Allergens List", [f"{s['entries_total']} Annex III Entries", "Annex III"],
+                                     "INCIDB", sep=": ")
+    desc = seo_common.fit_desc(f"The {s['entries_total']} EU fragrance allergens that labels must name above {lo} leave-on / {ro} "
+                               f"rinse-off, their deadlines and how many of {n(s['products'])} products list each.")
     header = gs.chrome()
     n_conditional = sum(1 for r in s["rows"] if r["conditional_transition"])
     dated = next(r for r in s["rows"] if r["placing_on_market_until"])

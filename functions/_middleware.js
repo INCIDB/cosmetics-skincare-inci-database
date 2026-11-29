@@ -11,6 +11,10 @@
 //    every locale, to its category hub, or an allergen to its entry on the EU allergen
 //    page. Only a real 404 is redirected: if a later refresh brings the monograph back,
 //    the page is served and its RETIRED row is dead weight to prune.
+// 4. Alternate spellings of a live monograph -> that monograph (since 2026-11-28). Search
+//    Console still showed old URLs whose slug never existed under the slug-only scheme
+//    (e.g. inci_136_water_aqua -> /landing/water_aqua, a 404): each alias 301s, in every
+//    locale and through rule 2, straight to the one live page for that ingredient.
 // Everything else falls through to the static assets (404.html, _headers unchanged).
 const OLD_HOST = "cosmetics-skincare-database.pages.dev";
 const NEW_HOST = "incidb.dataengineered.io";
@@ -28,6 +32,17 @@ const RETIRED = {
   sodium_cocoamphoacetate: "/landing/surfactants_cleansing",
   succinic_acid: "/landing/fragrance_colour",
   tropolone: "/landing/skin_conditioning",
+};
+
+// Alias -> live slug. Only slugs with no page of their own; the target must exist.
+const ALIASES = {
+  water_aqua: "aqua",
+  glycerine: "glycerin",
+  citrus_limon_lemon_peel_oil: "citrus_limon_peel_oil",
+  aloe_vera_extract: "aloe_barbadensis_leaf_extract",
+  avena_sativa_oat_kernel_extract: "avena_sativa_kernel_extract",
+  cocos_nucifera_coconut_oil: "cocos_nucifera_oil",
+  liquorice_glycyrrhiza_glabra_extract: "glycyrrhiza_glabra_root_extract",
 };
 
 // Repo-only files. Pages serves the whole repository root, so without this the
@@ -76,10 +91,15 @@ export async function onRequest({ request, env, next }) {
   }
   const m = OLD_MONOGRAPH.exec(url.pathname);
   if (m) {
-    url.pathname = `${m[1] || ""}/landing/${m[2]}`;
+    const slug = Object.prototype.hasOwnProperty.call(ALIASES, m[2]) ? ALIASES[m[2]] : m[2];
+    url.pathname = `${m[1] || ""}/landing/${slug}`;
     return Response.redirect(url.toString(), 301);
   }
   const r = MONOGRAPH.exec(url.pathname);
+  if (r && Object.prototype.hasOwnProperty.call(ALIASES, r[2])) {
+    url.pathname = `${r[1] || ""}/landing/${ALIASES[r[2]]}`;
+    return Response.redirect(url.toString(), 301);
+  }
   if (r && Object.prototype.hasOwnProperty.call(RETIRED, r[2])) {
     // Probe with a query string: on 2026-09-27 the bare URLs of monographs deleted from the
     // deployment still answered 200 from an edge copy (Age > 2 days; /landing/* is

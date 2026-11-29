@@ -34,6 +34,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from stats_common import (Site, esc, n, pct, data, svg_hbar, figure, table, section, toc, tiles,  # noqa: E402
                           article_ld, COPY_JS, STATS_CSS, write_outputs)
 from css_version import css_href  # noqa: E402
+import seo_common  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "stats"
@@ -327,9 +328,10 @@ def build_page(s, charts):
                     ("functions", "Ingredient functions"), ("coverage", "Enrichment coverage"), ("method", "Method, reuse and citation")])
     tile_html = tiles([("Products", n(P)), ("Brands", n(s["brands"])), ("Canonical INCI names", n(s["ingredient_names"])),
                        ("Ingredient positions", n(s["links"])), ("Median ingredients", str(s["ing_median"])), ("Snapshot", snap)])
-    title_tag = f"Cosmetics Ingredient Statistics {snap[:4]} — Most Common INCI Names, Fragrance, Parabens | INCIDB"
-    desc = (f"Cosmetics in numbers from {n(P)} product labels: the most common INCI ingredients, share of products with fragrance, parabens, silicones and sulfates, "
-            f"skincare actives, ingredient counts by product type, regulated ingredients. Free to cite and embed.")
+    # Budgeted like the generated landing pages (seo_common.fit_title / fit_desc, TITLE_MAX / DESC_MAX).
+    title_tag = seo_common.fit_title(f"Cosmetics Ingredient Statistics {snap[:4]}", ["INCI Names", "INCI"], "INCIDB")
+    desc = seo_common.fit_desc(f"Cosmetics in numbers from {n(P)} product labels: the top INCI ingredients and the share of "
+                               "products with fragrance, parabens, silicones or sulfates.")
     ld = article_ld(site, "Cosmetics ingredients in numbers: statistics from the INCIDB label corpus", desc, FIRST_PUBLISHED,
                     f"{site.base_url}/og-image.png", ["cosmetics ingredients", "INCI", "skincare", "fragrance allergens", "parabens"])
     header = chrome()

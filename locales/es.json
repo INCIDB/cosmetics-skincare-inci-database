@@ -5,6 +5,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "00ba094e48989721": {
+  "src": "What it holds",
+  "t": "Qué contiene",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "00f6f275bb3ffeed": {
   "src": "One list only: EU Annex III fragrance allergens (Regulation (EC) {0} as amended by Regulation (EU) {1}), matched on exact canonical name — {2} names flagged, with {3} recording the list. The US FDA has not yet published its MoCRA fragrance-allergen list, so this dataset carries no US flag.",
   "t": "Una sola lista: los alérgenos de fragancia del anexo III de la UE (Reglamento (CE) {0}, modificado por el Reglamento (UE) {1}), con coincidencia exacta del nombre canónico; {2} nombres marcados, con {3} registrando la lista. La FDA de EE. UU. aún no ha publicado su lista de alérgenos de fragancia de MoCRA, por lo que este conjunto de datos no incluye ningún indicador estadounidense.",
@@ -17,11 +23,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "0165688353ca8107": {
+  "src": "confidence",
+  "t": "confidence",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "01cb69f37ca2ba81": {
   "src": "Ingredients are listed in descending order of concentration, so the first name is the bulk of the product. {0} leads <1>{2}</1> of labels and {3} another {4}; {5} tops {6}, {7} (aerosol propellant) {8}.",
   "t": "Los ingredientes se enumeran en orden decreciente de concentración, así que el primer nombre es el grueso del producto. {0} encabeza <1>{2}</1> de las etiquetas y {3} otro {4}; {5} lidera {6}, {7} (propelente de aerosol) {8}.",
   "by": "claude-fable-5-1",
   "at": "2026-09-19"
+ },
+ "026b05ecde41aae2": {
+  "src": "Authored",
+  "t": "Autoría propia",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "027a1227b8d57829": {
   "src": "{0} — CAS {1}. INCI name for {2} (chemical name). CosIng functions: {3}.",
@@ -119,6 +137,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "0766f042fc684877": {
+  "src": "How is the data delivered, and is it a subscription?",
+  "t": "¿Cómo se entregan los datos y es una suscripción?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0791e3c0d17182e2": {
   "src": "EU Regulation",
   "t": "Reglamento de la UE",
@@ -154,6 +178,12 @@
   "t": "Proporción",
   "by": "claude-fable-5-1",
   "at": "2026-09-19"
+ },
+ "0a53b7cd6020157f": {
+  "src": "Prohibited, restricted or allowed with conditions, and the entry's conditions verbatim",
+  "t": "Prohibido, restringido o permitido con condiciones, y las condiciones de la entrada textualmente",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "0abd7c7ac6b18d85": {
   "src": "Directory Index",
@@ -203,6 +233,12 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
  },
+ "0d3fedff1b4026f8": {
+  "src": "Every archive holds the same seven tables as pipe-delimited {0} CSV and Apache Parquet with identical columns, plus {1} (per-column fill rates, distinct-value counts and the {2} of every source file), the data dictionary and the licence.",
+  "t": "Cada archivo contiene las mismas siete tablas en CSV {0} delimitado por barras verticales y en Apache Parquet con columnas idénticas, además de {1} (tasas de relleno por columna, recuentos de valores distintos y el {2} de cada archivo fuente), el diccionario de datos y la licencia.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0dd5c7746d5aac81": {
   "src": "How long ingredient lists are",
   "t": "Cuánto miden las listas de ingredientes",
@@ -214,6 +250,12 @@
   "t": "<0>{1} productos</0>: una fila por producto de Open Beauty Facts con una lista de ingredientes utilizable en el envase, conservando la declaración original literal para que el análisis pueda volver a derivarse.",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "0e6754a083cd3125": {
+  "src": "EU Annex II-VI regulatory status per ingredient and list entry, from the CosIng exports.",
+  "t": "Estado regulatorio de la UE según los anexos II-VI por ingrediente y entrada de lista, a partir de las exportaciones de CosIng.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "0f01ed56a1e32a05": {
   "src": "Example",
@@ -238,6 +280,12 @@
   "t": "{0} — CAS {1}. Nombre INCI de {2} (Ph. Eur.). Funciones CosIng: {3}.",
   "by": "claude-fable-5-1",
   "at": "2026-09-18"
+ },
+ "0fb5e90a0259cbde": {
+  "src": "End of the transition for placing non-compliant products on the market, on the entries that carry one",
+  "t": "Fin del periodo transitorio para introducir en el mercado productos no conformes, en las entradas que lo tienen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "0fcd8d598e53d287": {
   "src": "{0} — CAS {1}. INCI name for {2} (INN). Comedogenic {3} (Fulton). CosIng functions: {4}, {5}, {6}, {7}.",
@@ -269,11 +317,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "1166b1b87cf04b78": {
+  "src": "<0>ML and NLP teams</0> training ingredient-normalisation models: {1} pairs every raw label token with its canonical name, the resolution method and a confidence.",
+  "t": "<0>Equipos de ML y NLP</0> que entrenan modelos de normalización de ingredientes: {1} empareja cada token bruto de la etiqueta con su nombre canónico, el método de resolución y una confianza.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "119166b0c5ed8d43": {
+  "src": "A short selection. The full column reference, with types, sources and method notes, is on the <0>data schema page</0>.",
+  "t": "Una selección breve. La referencia completa de columnas, con tipos, fuentes y notas de método, está en la <0>página del esquema de datos</0>.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "11ae4b7826b805db": {
   "src": "Cosmetics ingredients in numbers: statistics from the INCIDB label corpus",
   "t": "Ingredientes cosméticos en cifras: estadísticas del corpus de etiquetas de INCIDB",
   "by": "claude-fable-5-1",
   "at": "2026-09-19"
+ },
+ "11e2539f0f3bd4c6": {
+  "src": "Distinct canonical INCI name, with its CosIng columns where it matched",
+  "t": "Nombre INCI canónico distinto, con sus columnas de CosIng cuando hubo coincidencia",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "11ff24df3a4989c7": {
   "src": "<0>Method — re-split.</0> Tokens that no method resolves are re-split by explicit rules (unclosed brackets, {1}/{2}, bullets, colons, {3} separators with an abbreviation guard, the last ingredient/\"contains\" marker, spacing around {4}, newlines and spaced dashes only where re-joining does not resolve, and a strict full-coverage split in which every word must belong to a matched name). Rules run only on unresolved tokens; nothing is fuzzy, and every recovered name must match the CosIng inventory or the cited typo and synonym maps exactly. A part cut out of a token carries its method's usual confidence minus {5}; {6} rows carry {7} and {8} rows {9}. {10} in {11} means the original text was re-tokenised with its newlines intact. The full rule list is in {12}.",
@@ -292,6 +358,12 @@
   "t": "Monografías de ingredientes agrupadas según las categorías funcionales de CosIng realmente registradas en ellas.",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "13b49d19cf3ed9a7": {
+  "src": "inci_name",
+  "t": "inci_name",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "13f6664711fc259d": {
   "src": "with your name, company and use case — we reply within {0} business day.",
@@ -443,6 +515,12 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-25"
  },
+ "1d871b47607d57f9": {
+  "src": "Flag for the EU fragrance allergens; {0} names the list",
+  "t": "Indicador de los alérgenos de fragancia de la UE; {0} nombra la lista",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "1dd8871fce7c7606": {
   "src": "Entries found on labels",
   "t": "Entradas encontradas en las etiquetas",
@@ -502,6 +580,12 @@
   "t": "Se eliminó un texto entre paréntesis",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "1f86c2e79a68268b": {
+  "src": "Product, brand and composition data are derived from Open Beauty Facts under the Open Database License (ODbL) {0}: free to use and redistribute, including commercially, with attribution to Open Beauty Facts contributors and share-alike for any redistributed derivative database. Ingredient enrichment contains data from the European Commission CosIng database, reused with attribution. The purchase pays for the normalisation, the join, the measurement and the delivery, not for exclusive rights to the data. The flags and ratings are informational, not medical, safety or legal advice.",
+  "t": "Los datos de productos, marcas y composición proceden de Open Beauty Facts bajo la Open Database License (ODbL) {0}: se pueden usar y redistribuir libremente, también con fines comerciales, con atribución a los colaboradores de Open Beauty Facts y la obligación de compartir igual cualquier base de datos derivada que se redistribuya. El enriquecimiento de ingredientes contiene datos de la base de datos CosIng de la Comisión Europea, reutilizados con atribución. La compra paga la normalización, la unión, la medición y la entrega, no derechos exclusivos sobre los datos. Los indicadores y las valoraciones son informativos, no asesoramiento médico, de seguridad ni jurídico.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "1fa81da9b72092a9": {
   "src": "Technical documentation for INCIDB: the seven-table schema, CosIng join coverage, canonicalisation method, and quick-start PyArrow/DuckDB snippets.",
@@ -707,6 +791,12 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
  },
+ "2927c2118889b9c6": {
+  "src": "The dataset",
+  "t": "El conjunto de datos",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "293074aa3203a855": {
   "src": "INCIDB ingredients linked to entries by exact CAS; review links and links not yet hand-checked ship but are left out of the published counts",
   "t": "Ingredientes de INCIDB vinculados a entradas por CAS exacto; los vínculos retenidos para revisión y los vínculos aún no revisados a mano se entregan, pero quedan fuera de los recuentos publicados",
@@ -742,6 +832,12 @@
   "t": "FUNCIONES COSING",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "2b61c21dfb096f6e": {
+  "src": "One row per",
+  "t": "Una fila por",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2bc1f6cae279573b": {
   "src": "— same CosIng function group",
@@ -832,6 +928,18 @@
   "t": "Conservantes y antioxidantes →",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "2f86008df534b989": {
+  "src": "annex_ii … annex_vi",
+  "t": "annex_ii … annex_vi",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "2f887def33825e52": {
+  "src": "functions",
+  "t": "functions",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2fb5c98d70557f94": {
   "src": "Product type / body parts, verbatim",
@@ -941,6 +1049,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "37a7cf30ee11d809": {
+  "src": "Cosmetics in numbers from {0} product labels: the top INCI ingredients and the share of products with fragrance, parabens, silicones or sulfates.",
+  "t": "Cosméticos en cifras con {0} etiquetas: los ingredientes INCI más frecuentes y cuántos productos llevan fragancia, parabenos, siliconas o sulfatos.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "389ba0edf7458431": {
   "src": "{0} is the INCI name of the substance known as {1} (INN), also recorded as {2} (Ph. Eur.), {3} (chemical name) and {4} (chemical name).",
   "t": "{0} es el nombre INCI de la sustancia conocida como {1} (DCI), registrada también como {2} (Ph. Eur.), {3} (nombre químico) y {4} (nombre químico).",
@@ -952,6 +1066,12 @@
   "t": "Texto de descripción química / IUPAC de CosIng",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "3909017245ef3421": {
+  "src": "Brand name as recorded in Open Beauty Facts",
+  "t": "Nombre de la marca tal como figura en Open Beauty Facts",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "397ba91b344fbe59": {
   "src": "Canonical INCI monograph",
@@ -1073,6 +1193,18 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-25"
  },
+ "429accd26e8766b3": {
+  "src": "The canonical name; every raw token that resolved to it is listed in the name map",
+  "t": "El nombre canónico; cada token bruto que se resolvió en él figura en el mapa de nombres",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "42a99243e4587013": {
+  "src": "<0>Ingredient scanner apps</0>: resolve a scanned label to canonical names, then show CosIng functions and EU Annex III allergen flags for the slots you can resolve.",
+  "t": "<0>Apps de escaneo de ingredientes</0>: resuelve una etiqueta escaneada en nombres canónicos y muestra las funciones de CosIng y los indicadores de alérgenos del anexo III de la UE para las posiciones que puedas resolver.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "42d220769ee8f936": {
   "src": "The list entry, e.g. an Annex III entry",
   "t": "La entrada de la lista, p. ej. una entrada del Anexo III",
@@ -1084,6 +1216,18 @@
   "t": "CosIng registra una restricción para este ingrediente ({0}), así que consulta la entrada correspondiente del anexo antes de formular.",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "42f86eeecdea72ff": {
+  "src": "<0>Compliance analysts and researchers</0> running bulk EU Annex audits: Annex II–VI status rows per ingredient with their conditions, plus the raw-to-canonical audit trail the join was built on.",
+  "t": "<0>Analistas de cumplimiento normativo e investigadores</0> que realizan auditorías masivas de los anexos de la UE: filas de estado de los anexos II–VI por ingrediente con sus condiciones, más el registro de auditoría de bruto a canónico sobre el que se construyó la unión.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "431eed44e35ece62": {
+  "src": "INCIDB is a relational snapshot of what is printed on cosmetic and skincare ingredient labels. Each product's on-pack ingredient declaration from Open Beauty Facts is split into tokens, every token is resolved to a canonical INCI name by an explicit ordered method, and the canonical names are joined on exact name to the European Commission CosIng inventory for functional categories, CAS and EC numbers, chemical descriptions and Annex II–VI membership. An EU regulatory overlay adds the Annex III fragrance-allergen labelling list of Regulation (EU) {0}, with its thresholds and transition dates, and one row per ingredient and Annex II–VI list entry with the conditions verbatim. Where a source has no value, the column is {1}: nothing is inferred, filled in or defaulted.",
+  "t": "INCIDB es un snapshot relacional de lo que está impreso en las etiquetas de ingredientes de cosméticos y productos para el cuidado de la piel. La lista de ingredientes del envase de cada producto, procedente de Open Beauty Facts, se divide en tokens; cada token se resuelve en un nombre INCI canónico mediante un método explícito y ordenado, y los nombres canónicos se unen por nombre exacto al inventario CosIng de la Comisión Europea para obtener categorías funcionales, números CAS y CE, descripciones químicas y pertenencia a los anexos II–VI. Una capa regulatoria de la UE añade la lista de etiquetado de alérgenos de fragancia del anexo III del Reglamento (UE) {0}, con sus umbrales y fechas de transición, y una fila por ingrediente y entrada de lista de los anexos II–VI con las condiciones textuales. Cuando una fuente no tiene valor, la columna es {1}: nada se infiere, se rellena ni se asigna por defecto.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "43284b74b99cd6ff": {
   "src": "The {0} EU fragrance allergens that must be named on cosmetic labels above {1} % (leave-on) / {2} % (rinse-off), their deadlines, and how often each appears on {3} products.",
@@ -1121,6 +1265,12 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
  },
+ "4589f82a3cb32c40": {
+  "src": "The {0} EU fragrance allergens that labels must name above {1} % leave-on / {2} % rinse-off, their deadlines and how many of {3} products list each.",
+  "t": "Los {0} alérgenos de fragancia de la UE que la etiqueta debe nombrar sobre {1} % (sin aclarado) / {2} % (con aclarado), plazos y uso en {3} productos.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "45ff27d3a9914ee4": {
   "src": "We could not send this automatically. Please write to",
   "t": "No hemos podido enviarlo automáticamente. Escribe a",
@@ -1150,6 +1300,18 @@
   "t": "Alérgenos de fragancia de la UE: la lista de etiquetado del Reglamento (UE) {0}",
   "by": "claude-opus-5.5",
   "at": "2026-09-25"
+ },
+ "47c39302132caa0c": {
+  "src": "chemical_description",
+  "t": "chemical_description",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "48a3661d846478fa": {
+  "src": "status",
+  "t": "status",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4908c71c18763b2d": {
   "src": "{0} (Annex II), {1} (Annex III), {2} (Annexes IV–VI); {3} reserved",
@@ -1181,17 +1343,41 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-25"
  },
+ "4b0f94400c3c372d": {
+  "src": "CosIng functional categories, multi-valued and semicolon-separated.",
+  "t": "Categorías funcionales de CosIng, multivalor y separadas por punto y coma.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "4b640de7369f2f44": {
   "src": "{0} (CosIng vocabulary)",
   "t": "{0} (vocabulario CosIng)",
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "4b85348edf05f518": {
+  "src": "Schema of the {0} INCIDB Complete tables and the {1} {2} tables, from products and ingredients to regulatory_status, with the source of each column.",
+  "t": "Esquema de las {0} tablas de INCIDB Complete y las {1} tablas de {2}, de products e ingredients a regulatory_status, con la fuente de cada columna.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "4bf939c2f8a9fec4": {
   "src": "{0}-indexed label position, contiguous {1} per product (a repeated ingredient keeps its first position); lower means declared earlier, i.e. present in a higher proportion",
   "t": "Posición en la etiqueta (contando desde {0}), consecutiva {1} en cada producto (un ingrediente repetido conserva su primera posición); cuanto más baja, antes se declara, es decir, mayor proporción",
   "by": "claude-opus-5.5",
   "at": "2026-09-25"
+ },
+ "4c4e0fc2b99c1036": {
+  "src": "<0>Formulation and recommender models</0>: the ordered composition links give position-weighted composition vectors across every product in the corpus.",
+  "t": "<0>Modelos de formulación y de recomendación</0>: los enlaces de composición ordenados proporcionan vectores de composición ponderados por posición para cada producto del corpus.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "4c62916f4e714902": {
+  "src": "How a raw label token was resolved to its canonical name (exact, cleaned, typo map, percent-stripped, parenthesis-stripped, synonym map, slash variant, split or unresolved).",
+  "t": "Cómo se resolvió un token bruto de la etiqueta en su nombre canónico (exact, cleaned, typo map, percent-stripped, parenthesis-stripped, synonym map, slash variant, split o unresolved).",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4cfd519c22b7bb52": {
   "src": "Relational schema for INCIDB's {0} tables — brands, products, ingredients, product_ingredients, ingredient_name_map — with source and coverage per column.",
@@ -1217,6 +1403,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "4d76dcee499093a8": {
+  "src": "The unparsed on-pack ingredient declaration, kept verbatim so you can re-derive the parse",
+  "t": "La lista de ingredientes del envase sin procesar, conservada textualmente para que puedas rehacer el análisis",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "4daacaf50c4c6625": {
   "src": "The left column counts distinct names; the right counts ingredient occurrences across product labels. They differ by an order of magnitude because a label corpus contains far more distinct strings — botanical variants, multilingual spellings, marketing tokens — than any regulatory inventory lists, while the slots on a real label are filled overwhelmingly by ingredients CosIng does cover. <0>Neither number alone describes the data.</0> {1}, {2} and the Annex flags are populated on the CosIng-matched subset only, at their own rates — see the {3} shipped with the archive.",
   "t": "La columna izquierda cuenta nombres distintos; la derecha, apariciones de ingredientes en las etiquetas de productos. Difieren en un orden de magnitud porque un corpus de etiquetas contiene muchas más cadenas distintas (variantes botánicas, grafías en varios idiomas, términos de marketing) de las que incluye cualquier inventario regulatorio, mientras que los huecos de una etiqueta real los ocupan de forma abrumadora ingredientes que CosIng sí cubre. <0>Ninguna de las dos cifras por sí sola describe los datos.</0> {1}, {2} y los indicadores de anexos solo se completan en el subconjunto con coincidencia en CosIng, cada uno con su propia tasa: consulta el {3} incluido en el archivo.",
@@ -1234,6 +1426,18 @@
   "t": "Muestra gratuita ({0} tablas, CSV + Parquet)",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "4e91256a11d1c6e0": {
+  "src": "ec_number",
+  "t": "ec_number",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "4eadaee9141d77b8": {
+  "src": "CAS registry and EC numbers, taken from CosIng only",
+  "t": "Números CAS y CE, tomados solo de CosIng",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4ed3cc99cea48a2c": {
   "src": "<0>✓</0> Korean text as printed, plus parsed limit, scope and effective-date fields",
@@ -1403,6 +1607,12 @@
   "by": "claude-fable-5-1",
   "at": "2026-09-18"
  },
+ "5a308b8297b2a820": {
+  "src": "INCI database: {0} cosmetic products, {1} canonical INCI names, CosIng enrichment, EU allergen and Annex II–VI tables. CSV + Parquet, {2} one-time.",
+  "t": "Base de datos INCI: {0} productos cosméticos, {1} nombres INCI canónicos, CosIng, tablas UE de alérgenos y anexos II–VI. CSV + Parquet, {2}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "5ac69e5c31d05fac": {
   "src": "skincare database",
   "t": "base de datos de cuidado de la piel",
@@ -1463,6 +1673,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "5e25bc1e4c5b83b5": {
+  "src": "Canonicalisation",
+  "t": "Canonicalización",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "5fd0067e9f5c053d": {
   "src": "Three sources, each with a documented join. Every source file's URL, download timestamp and {0} is recorded in the {1} shipped with the data.",
   "t": "Tres fuentes, cada una con una unión documentada. La URL, la marca de tiempo de descarga y {0} de cada archivo de origen se registran en {1}, incluido con los datos.",
@@ -1486,6 +1702,12 @@
   "t": "Marca de tiempo de ingesta (ISO {0})",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "61624c0975a5e8ea": {
+  "src": "What is in the free sample, and how does it differ from the full snapshot?",
+  "t": "¿Qué contiene la muestra gratuita y en qué se diferencia del snapshot completo?",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "6169af49e4ae9486": {
   "src": "Denominator is every product in the catalogue, not only facial skincare, which is why the shares are low. Products span shampoos, soaps, toothpastes, deodorants and makeup as well as face care.",
@@ -1571,6 +1793,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "64e41721c66301cf": {
+  "src": "What INCIDB is, and who it is for",
+  "t": "Qué es INCIDB y para quién es",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "64ec6abf64023a51": {
+  "src": "Position of the ingredient on the product label, {0}-indexed.",
+  "t": "Posición del ingrediente en la etiqueta del producto, con índice desde {0}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "652e43fd6135d010": {
   "src": "Raw label tokens are resolved to canonical INCI names by an explicit ordered procedure — entity decode, character strip, whitespace collapse, upper-case, then exact match, cleaned match, a small cited typo map, percentage stripping, parenthesis stripping, a synonym map, slash-variant splitting, and concatenation splitting only where both halves match the inventory. Tokens that none of them resolves are re-split by explicit rules (brackets, {0}, bullets, colons, {1} separators, line breaks), never fuzzily: every recovered name must match the inventory or the cited maps exactly, and unmatched text between recovered names is kept as {2}. A token that nothing resolves is kept verbatim and recorded as {3}, never guessed. The method used is stored per row in {4}, with {5} and {6} recording each cut, so every decision is auditable and reversible.",
   "t": "Los tokens originales de etiqueta se resuelven en nombres INCI canónicos mediante un procedimiento explícito y ordenado: decodificación de entidades, eliminación de caracteres, compactación de espacios, conversión a mayúsculas y, después, coincidencia exacta, coincidencia tras limpieza, un pequeño mapa de erratas con fuentes citadas, eliminación de porcentajes, eliminación de paréntesis, un mapa de sinónimos, separación de variantes con barra y división de palabras concatenadas solo cuando ambas mitades coinciden con el inventario. Los tokens que ninguno de estos pasos resuelve se vuelven a dividir mediante reglas explícitas (paréntesis, {0}, viñetas, dos puntos, separadores {1}, saltos de línea), nunca de forma aproximada: cada nombre recuperado debe coincidir exactamente con el inventario o con los mapas citados, y el texto sin coincidencia entre los nombres recuperados se conserva como {2}. Un token que nada resuelve se conserva literalmente y se registra como {3}, nunca se adivina. El método utilizado se guarda por fila en {4}, con {5} y {6} registrando cada corte, de modo que cada decisión es auditable y reversible.",
@@ -1613,6 +1847,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "67c9ae3df3c9d8be": {
+  "src": "Ingredient on a product label, with its position",
+  "t": "Ingrediente en la etiqueta de un producto, con su posición",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "67db402471df6395": {
+  "src": "Label parse",
+  "t": "Análisis de la etiqueta",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "689acbb94a592722": {
   "src": "{0} INCI monographs whose recorded CosIng functions place them under Active Treatments, Exfoliants &amp; UV Filters. CAS numbers, functional categories…",
   "t": "{0} monografías INCI cuyas funciones CosIng registradas las sitúan en Activos de tratamiento, exfoliantes y filtros UV. Números CAS, categorías funcionales…",
@@ -1654,6 +1900,12 @@
   "t": "NÚMERO CE",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "6a2fb0298382a1a9": {
+  "src": "How each raw token resolved, and the confidence attached to that method",
+  "t": "Cómo se resolvió cada token bruto y la confianza asociada a ese método",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "6a9ff080061eda3d": {
   "src": "GTIN / EAN barcode",
@@ -1793,6 +2045,12 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
  },
+ "71e557d55bc6f612": {
+  "src": "Annex III legal name and INCIDB match; unmatched names still get a row",
+  "t": "Nombre legal del anexo III y coincidencia en INCIDB; los nombres sin coincidencia también tienen una fila",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "725cb80fbc693ce7": {
   "src": "Two numbers, both published above. CosIng matches {0} of the {1} distinct canonical names but {2} of the {3} ingredient occurrences on labels; functions {4}; CAS {5}. The long tail of distinct names is botanical variants, multilingual spellings and marketing tokens no inventory lists.",
   "t": "Dos cifras, ambas publicadas arriba. CosIng coincide con {0} de los {1} nombres canónicos distintos, pero con {2} de las {3} apariciones de ingredientes en etiquetas; funciones {4}; CAS {5}. La cola larga de nombres distintos está formada por variantes botánicas, grafías en varios idiomas y términos de marketing que ningún inventario incluye.",
@@ -1865,6 +2123,18 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-25"
  },
+ "785fca2e7d2c45e8": {
+  "src": "position_index",
+  "t": "position_index",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "79c38602a3104aff": {
+  "src": "Both are one-time purchases of snapshot {0}, not a subscription. Evaluate the free sample first: it has the same tables, columns and {1}s.",
+  "t": "Ambas son compras de pago único del snapshot {0}, no una suscripción. Evalúa primero la muestra gratuita: tiene las mismas tablas, columnas y valores {1}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7b0432cf0db7b4df": {
   "src": "Open Beauty Facts",
   "t": "Open Beauty Facts",
@@ -1876,6 +2146,12 @@
   "t": "Solo <0>{1}</0> de los {2} nombres canónicos distintos coinciden con el inventario CosIng, pero esos nombres ocupan <3>{4}</3> de las {5} posiciones de ingrediente en las etiquetas. La larga cola de cadenas sin coincidencia (variantes botánicas, grafías multilingües, términos de marketing) es real pero rara en cualquier etiqueta concreta.",
   "by": "claude-fable-5-1",
   "at": "2026-09-19"
+ },
+ "7bcece2118da4b0c": {
+  "src": "CosIng chemical or IUPAC description text.",
+  "t": "Texto de descripción química o IUPAC de CosIng.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "7bf5878cb130bdbd": {
   "src": "retrieved {0}",
@@ -2201,6 +2477,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "8fce8789e61d063a": {
+  "src": "Rating on the {0} scale for the ingredients covered by the cited paper; NULL otherwise.",
+  "t": "Valoración en la escala {0} para los ingredientes que cubre el artículo citado; NULL en los demás.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "90d5aaffaf510ec1": {
   "src": "Confidence attached to the method",
   "t": "Confianza asociada al método",
@@ -2261,6 +2543,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "952c908a38ee5ec3": {
+  "src": "is_fungal_acne_trigger",
+  "t": "is_fungal_acne_trigger",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "95d3c2bac6bb1910": {
   "src": "By an explicit ordered procedure: HTML-entity decode, character stripping, whitespace collapse and upper-casing, then exact inventory match, cleaned match, a small cited typo map, percentage stripping, parenthesis stripping, a synonym map, slash-variant splitting, and concatenation splitting only where both halves match the inventory. Tokens that no method resolves are re-split by explicit rules into matched names plus unresolved_residual text; nothing is fuzzy. Anything that fails all of these is kept verbatim and recorded as unresolved rather than guessed. The method used for each token is shipped as the {0}-row ingredient_name_map table, so every decision is auditable.",
   "t": "Mediante un procedimiento explícito y ordenado: decodificación de entidades HTML, eliminación de caracteres, compactación de espacios y conversión a mayúsculas; después, coincidencia exacta con el inventario, coincidencia tras limpieza, un pequeño mapa de erratas con fuentes citadas, eliminación de porcentajes, eliminación de paréntesis, un mapa de sinónimos, separación de variantes con barra y división de palabras concatenadas solo cuando ambas mitades coinciden con el inventario. Los tokens que ningún método resuelve se vuelven a dividir mediante reglas explícitas en nombres reconocidos más texto unresolved_residual; nada es aproximado. Todo lo que no supera ninguno de estos pasos se conserva literalmente y se registra como sin resolver en lugar de adivinarse. El método utilizado para cada token se entrega como la tabla ingredient_name_map de {0} filas, de modo que cada decisión es auditable.",
@@ -2302,6 +2590,12 @@
   "t": "INCIDB — Base de datos INCI de cuidado de la piel y cosmética para desarrolladores",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "982001e998334043": {
+  "src": "Rating from one cited paper; {0} everywhere the paper does not reach",
+  "t": "Valoración de un único artículo citado; {0} en todo lo que el artículo no cubre",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "985a7da3b0878fa9": {
   "src": "CosIng's Update Date for the entry, as printed",
@@ -2351,6 +2645,24 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "9c117b5bf6cce227": {
+  "src": "Flag for the EU Annex III fragrance allergens of Regulation (EU) {0}.",
+  "t": "Indicador de los alérgenos de fragancia del anexo III de la UE del Reglamento (UE) {0}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "9cf25e64f5112ebe": {
+  "src": "{0} ingredients carry a comedogenic rating on the {1} scale, transcribed from Table I of Fulton JE Jr., J Soc Cosmet Chem {2}; every other ingredient is NULL. The fungal-acne flag is not a measured property: it is a rule-derived heuristic covering {3} fatty acids and their esters and polysorbates {4}, applied only to CosIng-matched ingredients, producing {5} flags. Its basis is the lipid dependence of Malassezia (DOI {6}, chain-length window per DOI {7}). Use it as a filter, not as a finding.",
+  "t": "{0} ingredientes tienen una valoración comedogénica en la escala {1}, transcrita de la Tabla I de Fulton JE Jr., J Soc Cosmet Chem {2}; todos los demás ingredientes son NULL. El indicador de acné fúngico no es una propiedad medida: es una heurística derivada de reglas que abarca los ácidos grasos {3} y sus ésteres y los polisorbatos {4}, aplicada solo a ingredientes con coincidencia en CosIng, y produce {5} indicadores. Su base es la dependencia lipídica de Malassezia (DOI {6}, ventana de longitud de cadena según DOI {7}). Úsalo como filtro, no como hallazgo.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "9d1ba16e1e34dd39": {
+  "src": "EU Fragrance Allergens List: {0} Annex III Entries | INCIDB",
+  "t": "Lista UE de alérgenos de fragancia: {0} entradas | INCIDB",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "9d1ccd5fd3f984af": {
   "src": "European Commission CosIng",
   "t": "CosIng de la Comisión Europea",
@@ -2374,6 +2686,12 @@
   "t": "Documentación",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "9f0c893d41a382ea": {
+  "src": "Open Beauty Facts product that carried a usable ingredient declaration",
+  "t": "Producto de Open Beauty Facts con una lista de ingredientes utilizable",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "9f177840253c3119": {
   "src": "<0>✓</0> {1} CAS sub-rows, with CosIng English names cross-referenced by CAS where CosIng lists the number",
@@ -2399,6 +2717,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "9fe8d7133fd2f581": {
+  "src": "is_common_allergen",
+  "t": "is_common_allergen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a04675d656000b94": {
   "src": "Each group is a plain rule over canonical INCI names (for example, any name ending in PARABEN; any name containing METHICONE or SILOXANE; the EU Annex III fragrance-allergen list for allergens). The rules describe presence on the label, not concentration or safety.",
   "t": "Cada grupo es una regla simple sobre nombres INCI canónicos (por ejemplo, cualquier nombre terminado en PARABEN; cualquier nombre que contenga METHICONE o SILOXANE; la lista de alérgenos de fragancia del Anexo III de la UE para los alérgenos). Las reglas describen la presencia en la etiqueta, no la concentración ni la seguridad.",
@@ -2410,6 +2734,12 @@
   "t": "El propio valor CAS de INCIDB (no se usa para la coincidencia)",
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
+ },
+ "a0a4c2c54065a626": {
+  "src": "Key fields",
+  "t": "Campos clave",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "a0b8cbf9584eb30e": {
   "src": "{0} — INCI name in the EU CosIng inventory. CosIng functions: {1}. CosIng lists no CAS number for this name.",
@@ -2663,6 +2993,12 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
  },
+ "aca6b043acb0fa5d": {
+  "src": "CosIng Annex exports",
+  "t": "Exportaciones de anexos de CosIng",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "acc278398bbdc07b": {
   "src": "One list only: the fragrance allergens of Annex III to the EU Cosmetics Regulation (Regulation (EC) {0} as amended by Regulation (EU) {1}), matched by exact INCI name, then by the collective label name the Regulation prescribes, then by CAS number for chemically defined substances only. {2} names are flagged and allergen_source records the list; {3} of products carry at least one (about {4} of products list ingredients as unsplit text that the allergen flags do not reach). The US FDA has not yet published its MoCRA fragrance-allergen list, so this dataset carries no US flag.",
   "t": "Una sola lista: los alérgenos de fragancia del anexo III del Reglamento de Cosméticos de la UE (Reglamento (CE) {0}, modificado por el Reglamento (UE) {1}), cotejados por nombre INCI exacto, luego por el nombre colectivo de etiqueta que prescribe el Reglamento, y por último por número CAS solo en sustancias químicamente definidas. Hay {2} nombres marcados y allergen_source registra la lista; {3} de los productos llevan al menos uno (alrededor de {4} de los productos listan los ingredientes como texto sin dividir, que los indicadores de alérgenos no alcanzan). La FDA de EE. UU. aún no ha publicado su lista de alérgenos de fragancia de MoCRA, por lo que este conjunto de datos no incluye ningún indicador estadounidense.",
@@ -2717,11 +3053,29 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
  },
+ "aff13a7169552975": {
+  "src": "Raw label token and the canonical name it resolved to",
+  "t": "Token bruto de la etiqueta y el nombre canónico en el que se resolvió",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "b035d39758e865d2": {
+  "src": "Checkout is a Stripe payment page (card, Apple Pay or Google Pay), followed by an instant download. INCIDB Complete is one archive with all seven tables in CSV and Parquet, build_report.json, the data dictionary and the licence. INCIDB Korea delivers two archives of the same edition, because its links join to that edition's ingredient ids. Both are one-time purchases of snapshot {0}, not a subscription.",
+  "t": "El pago se realiza en una página de Stripe (tarjeta, Apple Pay o Google Pay), seguido de una descarga inmediata. INCIDB Complete es un archivo con las siete tablas en CSV y Parquet, build_report.json, el diccionario de datos y la licencia. INCIDB Korea entrega dos archivos de la misma edición, porque sus enlaces se unen a los identificadores de ingredientes de esa edición. Ambas son compras de pago único del snapshot {0}, no una suscripción.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b08ae37ed0218a85": {
   "src": "Snapshot",
   "t": "Snapshot",
   "by": "claude-fable-5-1",
   "at": "2026-09-19"
+ },
+ "b1501a2b023ded0b": {
+  "src": "The same seven tables and the same columns, as CSV and Parquet: {0} products with their brands, their {1} referenced ingredients, all their composition links and the name-map rows for their own label tokens. A product is eligible when at least {2} of its linked ingredients are CosIng-matched, and the draw is a seeded random sample of that pool, so the sample looks better than the corpus average. Plan against the corpus-wide numbers on this page, not against the sample.",
+  "t": "Las mismas siete tablas y las mismas columnas, en CSV y Parquet: {0} productos con sus marcas, sus {1} ingredientes referenciados, todos sus enlaces de composición y las filas del mapa de nombres de sus propios tokens de etiqueta. Un producto es elegible cuando al menos el {2} de sus ingredientes enlazados tiene coincidencia en CosIng, y la selección es una muestra aleatoria con semilla de ese conjunto, por lo que la muestra se ve mejor que la media del corpus. Planifica con las cifras de todo el corpus de esta página, no con la muestra.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b152f6a114387249": {
   "src": "{0} — CAS {1}. CosIng functions: {2}, {3}, {4}, {5}, {6}. INCI name as listed in the EU CosIng inventory.",
@@ -2758,6 +3112,12 @@
   "t": "Figura en el aviso {0} del MFDS, Anexo {1} — ingredientes de tintes capilares.",
   "by": "claude-opus-5.5",
   "at": "2026-09-30"
+ },
+ "b2d143be9cdfd660": {
+  "src": "Rule-derived flag; NULL where the rule was not applicable.",
+  "t": "Indicador derivado de reglas; NULL donde la regla no era aplicable.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b312e2b057ff9dc2": {
   "src": "Annex III entry reference as printed",
@@ -2855,6 +3215,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "b7a5dd50362dc48b": {
+  "src": "Seven tables, row counts and key fields",
+  "t": "Siete tablas, recuentos de filas y campos clave",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b80fe9dbd476d5e6": {
   "src": "[Annex III]",
   "t": "[Anexo III]",
@@ -2878,6 +3244,12 @@
   "t": "Método de resolución",
   "by": "claude-fable-5-1",
   "at": "2026-09-19"
+ },
+ "ba243f7d9cb1a792": {
+  "src": "<0>Edition and update date:</0> this page describes snapshot {1}, built on {2} Oct {3} (the {4} stamp of its {5}). Two columns are present but empty in this snapshot and must not be relied on: {6} (the CosIng export used carries no update date) and {7} (labels almost never declare percentages).",
+  "t": "<0>Edición y fecha de actualización:</0> esta página describe el snapshot {1}, generado el {2} de oct. de {3} (la marca {4} de su {5}). Dos columnas están presentes pero vacías en este snapshot y no deben usarse: {6} (la exportación de CosIng utilizada no incluye fecha de actualización) y {7} (las etiquetas casi nunca declaran porcentajes).",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "ba8304f1afccfed5": {
   "src": "The five-table INCIDB schema, the CosIng join and its measured coverage, and quick-start PyArrow/DuckDB snippets.",
@@ -2908,6 +3280,12 @@
   "t": "{0} monografías INCI cuyas funciones CosIng registradas las sitúan en Acondicionadores cutáneos y emolientes. Números CAS, categorías funcionales y posiciones…",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "badb0bd0dd17e72f": {
+  "src": "It is built for teams who need ingredient data they can query, join and audit offline, rather than a lookup website:",
+  "t": "Está pensado para equipos que necesitan datos de ingredientes que puedan consultar, unir y auditar sin conexión, en lugar de un sitio web de consulta:",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "bb768d009de898ae": {
   "src": "Sources, reuse and citation",
@@ -3131,6 +3509,12 @@
   "by": "claude-fable-5-1",
   "at": "2026-09-18"
  },
+ "c4dce67fe53a55ac": {
+  "src": "Ingredient, jurisdiction and Annex II–VI list entry; there is never a \"not listed\" row",
+  "t": "Ingrediente, jurisdicción y entrada de lista de los anexos II–VI; nunca hay una fila de «no listado»",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c5284de4c5369d1a": {
   "src": "Product data © Open Beauty Facts contributors, under the Open Database License (ODbL) {0}. Ingredient enrichment contains data from the European Commission CosIng database, reused with attribution.",
   "t": "Datos de productos © colaboradores de Open Beauty Facts, bajo la Open Database License (ODbL) {0}. El enriquecimiento de ingredientes contiene datos de la base de datos CosIng de la Comisión Europea, reutilizados con atribución.",
@@ -3167,6 +3551,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "c81a1d8af83e1fb5": {
+  "src": "Membership of Annexes II to VI of the EU Cosmetics Regulation, from CosIng; NULL when not CosIng-matched.",
+  "t": "Pertenencia a los anexos II a VI del Reglamento de Cosméticos de la UE, según CosIng; NULL cuando no hay coincidencia en CosIng.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c864453f9631dbfd": {
   "src": "<0>✓</0> {1} ordered composition links",
   "t": "<0>✓</0> {1} enlaces de composición ordenados",
@@ -3179,6 +3569,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "c8a600417d9dd874": {
+  "src": "CAS registry number, taken from CosIng only.",
+  "t": "Número de registro CAS, tomado solo de CosIng.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c8dcd1b9fe7fbfce": {
+  "src": "Cosmetics Ingredient Statistics {0} — INCI Names | INCIDB",
+  "t": "Estadísticas INCI de cosméticos {0} | INCIDB",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c944c47d0c01f94d": {
   "src": "Dr. Sarah Jenkins",
   "t": "Dra. Laura Gómez",
@@ -3190,6 +3592,12 @@
   "t": "USD, pago único",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "c9d09502c5efe3eb": {
+  "src": "cas_number",
+  "t": "cas_number",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "c9f0e083ddbaf843": {
   "src": "Skin-Conditioning &amp; Emollient Agents | INCIDB",
@@ -3245,6 +3653,12 @@
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
  },
+ "ce6c7c15ca89be90": {
+  "src": "It is not a safety assessment, a medical reference or legal advice. The flags and ratings are informational, and the absence of a regulatory row is not a status.",
+  "t": "No es una evaluación de seguridad, una referencia médica ni asesoramiento jurídico. Los indicadores y las valoraciones son informativos, y la ausencia de una fila regulatoria no es un estado.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ceb8218dd9ac5ebc": {
   "src": "build_report.json",
   "t": "build_report.json",
@@ -3274,6 +3688,12 @@
   "t": "<0>CosIng de la Comisión Europea</0>: el inventario de ingredientes (categorías funcionales, números CAS y CE, descripciones químicas, restricciones y pertenencia a los anexos II–VI). Unido por coincidencia exacta del nombre canónico; los nombres sin coincidencia son {1} en todas las columnas derivadas de CosIng, nunca un valor de relleno. Las exportaciones de los anexos II–VI también alimentan {2}, cotejadas únicamente por el nombre del glosario CosIng o por el nombre «Identified INGREDIENTS» de CosIng (sin ruta por CAS). La ausencia de una fila no es un estado, y nada de ello constituye asesoramiento legal.",
   "by": "claude-opus-5.5",
   "at": "2026-09-24"
+ },
+ "d013216c29bde8de": {
+  "src": "<0>Retail and marketplace enrichment</0>: attach functions and restrictions to product pages, with {1} where nothing is known rather than a guess.",
+  "t": "<0>Enriquecimiento para retail y marketplaces</0>: añade funciones y restricciones a las páginas de producto, con {1} donde no se sabe nada en lugar de una suposición.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "d054b356be36272e": {
   "src": "CAS and EC numbers as printed for the entry",
@@ -3341,6 +3761,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "d4d4f93c0b6752a1": {
+  "src": "Position on the label, contiguous per product; lower means declared earlier",
+  "t": "Posición en la etiqueta, contigua por producto; un valor menor significa declarado antes",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "d4e18168ce6fb2ff": {
   "src": "INCIDB Complete · {0}",
   "t": "INCIDB Complete · {0}",
@@ -3382,6 +3808,12 @@
   "t": "{0} — CAS {1}. Nombre INCI de {2} (Ph. Eur.). Funciones CosIng: {3}, {4}, {5}.",
   "by": "claude-fable-5-1",
   "at": "2026-09-18"
+ },
+ "d917856d3a1f9444": {
+  "src": "CosIng functional categories, multi-valued and separated by semicolons",
+  "t": "Categorías funcionales de CosIng, multivalor y separadas por punto y coma",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "d929a978127abb17": {
   "src": "{0} — CAS {1}. INCI name as listed in the EU CosIng inventory.",
@@ -3431,11 +3863,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-16"
  },
+ "dcf2502b0213aa47": {
+  "src": "Confidence attached to the resolution method.",
+  "t": "Confianza asociada al método de resolución.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "dd40bb47f01d3e2e": {
   "src": "By an explicit ordered procedure — entity decode, character strip, whitespace collapse, upper-case, then exact match, cleaned match, typo map, percent stripping, parenthesis stripping, synonym map, slash variant, and concatenation splitting only when both halves match. Anything that fails all of them is recorded as {0}, never guessed. The method per token ships as the {1} table.",
   "t": "Mediante un procedimiento explícito y ordenado: decodificación de entidades, eliminación de caracteres, compactación de espacios, conversión a mayúsculas y, después, coincidencia exacta, coincidencia tras limpieza, mapa de erratas, eliminación de porcentajes, eliminación de paréntesis, mapa de sinónimos, variante con barra y división de palabras concatenadas solo cuando ambas mitades coinciden. Todo lo que no supera ninguno de estos pasos se registra como {0}, nunca se adivina. El método por token se entrega como la tabla {1}.",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "de260cb51188b60e": {
+  "src": "EC number, taken from CosIng.",
+  "t": "Número CE, tomado de CosIng.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "de39f4653e0c7009": {
   "src": "Method, reuse and citation",
@@ -3520,6 +3964,12 @@
   "t": "{0} — CAS {1}. Nombre INCI de {2} (nombre químico). Comedogenicidad {3} (Fulton). Funciones CosIng: {4}.",
   "by": "claude-fable-5-1",
   "at": "2026-09-18"
+ },
+ "e41df00e9031d2dc": {
+  "src": "Canonical INCI name; every raw label token that resolved to it is listed in ingredient_name_map.",
+  "t": "Nombre INCI canónico; cada token bruto de la etiqueta que se resolvió en él figura en ingredient_name_map.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "e494151620b660d1": {
   "src": "Name(s) in the Regulation",
@@ -3701,6 +4151,12 @@
   "by": "claude-fable-5-1",
   "at": "2026-09-19"
  },
+ "efefa1f362aec6d1": {
+  "src": "comedogenic_rating",
+  "t": "comedogenic_rating",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f0409418fbf3f9e9": {
   "src": "{0} is listed in the European Commission CosIng inventory under the functional category {1}. CosIng records no CAS number for it, so the column is NULL rather than guessed.",
   "t": "{0} figura en el inventario CosIng de la Comisión Europea en la categoría funcional {1}. CosIng no registra ningún número CAS para este ingrediente, por lo que la columna es NULL en lugar de una suposición.",
@@ -3856,6 +4312,12 @@
   "t": "Posiciones en la etiqueta según la muestra gratuita de INCIDB. Una posición más baja significa que el ingrediente se declara antes, es decir, que está presente en mayor proporción.",
   "by": "claude-opus-5",
   "at": "2026-09-16"
+ },
+ "fae1b17458d7a917": {
+  "src": "What licence applies, and can I use the data commercially?",
+  "t": "¿Qué licencia se aplica y puedo usar los datos con fines comerciales?",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "fba258664223261d": {
   "src": "Secure card checkout via Stripe (card / Apple Pay / Google Pay) with <0>instant download</0> after payment. The purchase covers delivery and the engineering, <1>not</1> exclusive rights to the data — it stays ODbL. Company invoice, a custom slice, or a question first? <2>Open the contact form</2>.",
