@@ -1,8 +1,8 @@
 {
  "dataset": "INCIDB",
  "page": "https://incidb.dataengineered.io/eu-fragrance-allergens/",
- "generated": "2026-11-28",
- "snapshot": "2026-10-10",
+ "generated": "2026-12-10",
+ "snapshot": "2026-12-10",
  "legal_source": {
   "text": "Annex III to Regulation (EC) No 1223/2009 as amended by Regulation (EU) 2023/1545",
   "consolidated_version": "18.05.2026",
@@ -11,12 +11,12 @@
  },
  "license": "Counts: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), attribute with a link to the page; product data (c) Open Beauty Facts contributors, ODbL v1.0",
  "totals": {
-  "products": 20435,
-  "products_declaring_any": 9670,
-  "share_pct": 47.3,
-  "unsplit_text_products_pct": 2.3,
+  "products": 23659,
+  "products_declaring_any": 11081,
+  "share_pct": 46.8,
+  "unsplit_text_products_pct": 2.1,
   "entries": 81,
-  "entries_on_labels": 76
+  "entries_on_labels": 77
  },
  "entries": [
   {
@@ -37,8 +37,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 5491,
-   "share_pct": 26.9
+   "products": 6234,
+   "share_pct": 26.3
   },
   {
    "ref": "84",
@@ -55,8 +55,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 5421,
-   "share_pct": 26.5
+   "products": 6208,
+   "share_pct": 26.2
   },
   {
    "ref": "45",
@@ -73,8 +73,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": true,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 3095,
-   "share_pct": 15.1
+   "products": 3600,
+   "share_pct": 15.2
   },
   {
    "ref": "86",
@@ -94,7 +94,7 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 2765,
+   "products": 3184,
    "share_pct": 13.5
   },
   {
@@ -112,8 +112,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 2444,
-   "share_pct": 12.0
+   "products": 2875,
+   "share_pct": 12.2
   },
   {
    "ref": "78",
@@ -130,8 +130,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 2392,
-   "share_pct": 11.7
+   "products": 2690,
+   "share_pct": 11.4
   },
   {
    "ref": "75",
@@ -148,8 +148,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 1704,
-   "share_pct": 8.3
+   "products": 1987,
+   "share_pct": 8.4
   },
   {
    "ref": "77",
@@ -166,7 +166,7 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 1634,
+   "products": 1899,
    "share_pct": 8.0
   },
   {
@@ -188,8 +188,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 1474,
-   "share_pct": 7.2
+   "products": 1659,
+   "share_pct": 7.0
   },
   {
    "ref": "90",
@@ -206,8 +206,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 1307,
-   "share_pct": 6.4
+   "products": 1561,
+   "share_pct": 6.6
   },
   {
    "ref": "338",
@@ -227,8 +227,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 769,
-   "share_pct": 3.8
+   "products": 918,
+   "share_pct": 3.9
   },
   {
    "ref": "85",
@@ -245,7 +245,7 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 727,
+   "products": 860,
    "share_pct": 3.6
   },
   {
@@ -263,7 +263,7 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 722,
+   "products": 828,
    "share_pct": 3.5
   },
   {
@@ -281,8 +281,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 678,
-   "share_pct": 3.3
+   "products": 809,
+   "share_pct": 3.4
   },
   {
    "ref": "344",
@@ -302,8 +302,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 438,
-   "share_pct": 2.1
+   "products": 581,
+   "share_pct": 2.5
   },
   {
    "ref": "351",
@@ -326,8 +326,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 417,
-   "share_pct": 2.0
+   "products": 562,
+   "share_pct": 2.4
   },
   {
    "ref": "337",
@@ -344,8 +344,26 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 406,
-   "share_pct": 2.0
+   "products": 541,
+   "share_pct": 2.3
+  },
+  {
+   "ref": "346",
+   "legal_names": [
+    "Vanillin"
+   ],
+   "label_as": null,
+   "cas": [
+    "121-33-5"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 362,
+   "share_pct": 1.5
   },
   {
    "ref": "360",
@@ -376,8 +394,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 274,
-   "share_pct": 1.3
+   "products": 334,
+   "share_pct": 1.4
   },
   {
    "ref": "361",
@@ -395,44 +413,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 270,
-   "share_pct": 1.3
-  },
-  {
-   "ref": "67",
-   "legal_names": [
-    "Amyl cinnamal"
-   ],
-   "label_as": null,
-   "cas": [
-    "122-40-7"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": null,
-   "making_available_until": null,
-   "conditional_transition": false,
-   "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 256,
-   "share_pct": 1.3
-  },
-  {
-   "ref": "346",
-   "legal_names": [
-    "Vanillin"
-   ],
-   "label_as": null,
-   "cas": [
-    "121-33-5"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 245,
-   "share_pct": 1.2
+   "products": 324,
+   "share_pct": 1.4
   },
   {
    "ref": "371",
@@ -452,8 +434,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 222,
-   "share_pct": 1.1
+   "products": 297,
+   "share_pct": 1.3
   },
   {
    "ref": "353",
@@ -471,8 +453,26 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 219,
-   "share_pct": 1.1
+   "products": 290,
+   "share_pct": 1.2
+  },
+  {
+   "ref": "67",
+   "legal_names": [
+    "Amyl cinnamal"
+   ],
+   "label_as": null,
+   "cas": [
+    "122-40-7"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": null,
+   "making_available_until": null,
+   "conditional_transition": false,
+   "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
+   "products": 283,
+   "share_pct": 1.2
   },
   {
    "ref": "343",
@@ -492,26 +492,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 210,
-   "share_pct": 1.0
-  },
-  {
-   "ref": "82",
-   "legal_names": [
-    "Farnesol"
-   ],
-   "label_as": null,
-   "cas": [
-    "4602-84-0"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": null,
-   "making_available_until": null,
-   "conditional_transition": false,
-   "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 183,
-   "share_pct": 0.9
+   "products": 278,
+   "share_pct": 1.2
   },
   {
    "ref": "355",
@@ -530,7 +512,25 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 180,
+   "products": 221,
+   "share_pct": 0.9
+  },
+  {
+   "ref": "336",
+   "legal_names": [
+    "Hexamethylindanopyran"
+   ],
+   "label_as": null,
+   "cas": [
+    "1222-05-5"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 216,
    "share_pct": 0.9
   },
   {
@@ -548,26 +548,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 168,
-   "share_pct": 0.8
-  },
-  {
-   "ref": "336",
-   "legal_names": [
-    "Hexamethylindanopyran"
-   ],
-   "label_as": null,
-   "cas": [
-    "1222-05-5"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 165,
-   "share_pct": 0.8
+   "products": 209,
+   "share_pct": 0.9
   },
   {
    "ref": "76",
@@ -584,7 +566,43 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 162,
+   "products": 203,
+   "share_pct": 0.9
+  },
+  {
+   "ref": "369",
+   "legal_names": [
+    "Geranyl Acetate"
+   ],
+   "label_as": null,
+   "cas": [
+    "105-87-3"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 200,
+   "share_pct": 0.8
+  },
+  {
+   "ref": "82",
+   "legal_names": [
+    "Farnesol"
+   ],
+   "label_as": null,
+   "cas": [
+    "4602-84-0"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": null,
+   "making_available_until": null,
+   "conditional_transition": false,
+   "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
+   "products": 199,
    "share_pct": 0.8
   },
   {
@@ -604,44 +622,7 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 146,
-   "share_pct": 0.7
-  },
-  {
-   "ref": "329",
-   "legal_names": [
-    "Anethole"
-   ],
-   "label_as": null,
-   "cas": [
-    "104-46-1",
-    "4180-23-8"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 138,
-   "share_pct": 0.7
-  },
-  {
-   "ref": "369",
-   "legal_names": [
-    "Geranyl Acetate"
-   ],
-   "label_as": null,
-   "cas": [
-    "105-87-3"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 137,
+   "products": 173,
    "share_pct": 0.7
   },
   {
@@ -662,7 +643,44 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 134,
+   "products": 166,
+   "share_pct": 0.7
+  },
+  {
+   "ref": "329",
+   "legal_names": [
+    "Anethole"
+   ],
+   "label_as": null,
+   "cas": [
+    "104-46-1",
+    "4180-23-8"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 158,
+   "share_pct": 0.7
+  },
+  {
+   "ref": "327",
+   "legal_names": [
+    "Acetyl Cedrene"
+   ],
+   "label_as": null,
+   "cas": [
+    "32388-55-9"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 156,
    "share_pct": 0.7
   },
   {
@@ -682,45 +700,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 123,
-   "share_pct": 0.6
-  },
-  {
-   "ref": "327",
-   "legal_names": [
-    "Acetyl Cedrene"
-   ],
-   "label_as": null,
-   "cas": [
-    "32388-55-9"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 121,
-   "share_pct": 0.6
-  },
-  {
-   "ref": "362",
-   "legal_names": [
-    "Mentha Viridis Leaf Oil"
-   ],
-   "label_as": null,
-   "cas": [
-    "8008-79-5",
-    "84696-51-5"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 118,
-   "share_pct": 0.6
+   "products": 156,
+   "share_pct": 0.7
   },
   {
    "ref": "333",
@@ -739,7 +720,26 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 116,
+   "products": 152,
+   "share_pct": 0.6
+  },
+  {
+   "ref": "362",
+   "legal_names": [
+    "Mentha Viridis Leaf Oil"
+   ],
+   "label_as": null,
+   "cas": [
+    "8008-79-5",
+    "84696-51-5"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 134,
    "share_pct": 0.6
   },
   {
@@ -757,8 +757,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 105,
-   "share_pct": 0.5
+   "products": 132,
+   "share_pct": 0.6
   },
   {
    "ref": "364",
@@ -778,25 +778,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 105,
-   "share_pct": 0.5
-  },
-  {
-   "ref": "334",
-   "legal_names": [
-    "Dimethyl Phenethyl Acetate"
-   ],
-   "label_as": null,
-   "cas": [
-    "151-05-3"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 96,
+   "products": 126,
    "share_pct": 0.5
   },
   {
@@ -814,7 +796,25 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 94,
+   "products": 120,
+   "share_pct": 0.5
+  },
+  {
+   "ref": "334",
+   "legal_names": [
+    "Dimethyl Phenethyl Acetate"
+   ],
+   "label_as": null,
+   "cas": [
+    "151-05-3"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 120,
    "share_pct": 0.5
   },
   {
@@ -847,7 +847,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 78,
+   "products": 95,
    "share_pct": 0.4
   },
   {
@@ -865,26 +865,8 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 70,
-   "share_pct": 0.3
-  },
-  {
-   "ref": "324",
-   "legal_names": [
-    "Methyl Salicylate"
-   ],
-   "label_as": null,
-   "cas": [
-    "119-36-8"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": true,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 70,
-   "share_pct": 0.3
+   "products": 89,
+   "share_pct": 0.4
   },
   {
    "ref": "157",
@@ -915,8 +897,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": true,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 66,
-   "share_pct": 0.3
+   "products": 88,
+   "share_pct": 0.4
   },
   {
    "ref": "358",
@@ -935,7 +917,43 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 63,
+   "products": 87,
+   "share_pct": 0.4
+  },
+  {
+   "ref": "330",
+   "legal_names": [
+    "Benzaldehyde"
+   ],
+   "label_as": null,
+   "cas": [
+    "100-52-7"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 83,
+   "share_pct": 0.4
+  },
+  {
+   "ref": "324",
+   "legal_names": [
+    "Methyl Salicylate"
+   ],
+   "label_as": null,
+   "cas": [
+    "119-36-8"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": true,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 77,
    "share_pct": 0.3
   },
   {
@@ -953,7 +971,7 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 61,
+   "products": 74,
    "share_pct": 0.3
   },
   {
@@ -975,7 +993,28 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 58,
+   "products": 64,
+   "share_pct": 0.3
+  },
+  {
+   "ref": "352",
+   "legal_names": [
+    "Citrus Aurantium Bergamia Peel Oil"
+   ],
+   "label_as": null,
+   "cas": [
+    "68648-33-9",
+    "8007-75-8",
+    "85049-52-1",
+    "89957-91-5"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 64,
    "share_pct": 0.3
   },
   {
@@ -999,7 +1038,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": true,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 57,
+   "products": 63,
    "share_pct": 0.3
   },
   {
@@ -1022,47 +1061,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 55,
+   "products": 61,
    "share_pct": 0.3
-  },
-  {
-   "ref": "330",
-   "legal_names": [
-    "Benzaldehyde"
-   ],
-   "label_as": null,
-   "cas": [
-    "100-52-7"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 51,
-   "share_pct": 0.2
-  },
-  {
-   "ref": "352",
-   "legal_names": [
-    "Citrus Aurantium Bergamia Peel Oil"
-   ],
-   "label_as": null,
-   "cas": [
-    "68648-33-9",
-    "8007-75-8",
-    "85049-52-1",
-    "89957-91-5"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 50,
-   "share_pct": 0.2
   },
   {
    "ref": "357",
@@ -1084,7 +1084,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 49,
+   "products": 56,
    "share_pct": 0.2
   },
   {
@@ -1102,7 +1102,25 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": true,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 37,
+   "products": 48,
+   "share_pct": 0.2
+  },
+  {
+   "ref": "339",
+   "legal_names": [
+    "Trimethylcyclopentenyl Methylisopentenol"
+   ],
+   "label_as": null,
+   "cas": [
+    "67801-20-1"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 39,
    "share_pct": 0.2
   },
   {
@@ -1124,26 +1142,8 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 31,
+   "products": 39,
    "share_pct": 0.2
-  },
-  {
-   "ref": "339",
-   "legal_names": [
-    "Trimethylcyclopentenyl Methylisopentenol"
-   ],
-   "label_as": null,
-   "cas": [
-    "67801-20-1"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 30,
-   "share_pct": 0.1
   },
   {
    "ref": "350",
@@ -1163,25 +1163,25 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 25,
+   "products": 30,
    "share_pct": 0.1
   },
   {
-   "ref": "91",
+   "ref": "370",
    "legal_names": [
-    "Evernia prunastri extract"
+    "Isoeugenyl Acetate"
    ],
    "label_as": null,
    "cas": [
-    "90028-68-5"
+    "93-29-8"
    ],
    "leave_on_pct": 0.001,
    "rinse_off_pct": 0.01,
-   "placing_on_market_until": null,
-   "making_available_until": null,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
    "conditional_transition": false,
-   "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 20,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 27,
    "share_pct": 0.1
   },
   {
@@ -1199,7 +1199,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": true,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 20,
+   "products": 26,
    "share_pct": 0.1
   },
   {
@@ -1218,25 +1218,25 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 20,
+   "products": 24,
    "share_pct": 0.1
   },
   {
-   "ref": "370",
+   "ref": "91",
    "legal_names": [
-    "Isoeugenyl Acetate"
+    "Evernia prunastri extract"
    ],
    "label_as": null,
    "cas": [
-    "93-29-8"
+    "90028-68-5"
    ],
    "leave_on_pct": 0.001,
    "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
+   "placing_on_market_until": null,
+   "making_available_until": null,
    "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 20,
+   "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
+   "products": 22,
    "share_pct": 0.1
   },
   {
@@ -1254,7 +1254,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 13,
+   "products": 20,
    "share_pct": 0.1
   },
   {
@@ -1273,7 +1273,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 13,
+   "products": 18,
    "share_pct": 0.1
   },
   {
@@ -1291,8 +1291,26 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 10,
-   "share_pct": 0.0
+   "products": 15,
+   "share_pct": 0.1
+  },
+  {
+   "ref": "335",
+   "legal_names": [
+    "Hexadecanolactone"
+   ],
+   "label_as": null,
+   "cas": [
+    "109-29-5"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 12,
+   "share_pct": 0.1
   },
   {
    "ref": "124",
@@ -1315,24 +1333,6 @@
    "share_pct": 0.0
   },
   {
-   "ref": "335",
-   "legal_names": [
-    "Hexadecanolactone"
-   ],
-   "label_as": null,
-   "cas": [
-    "109-29-5"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 10,
-   "share_pct": 0.0
-  },
-  {
    "ref": "74",
    "legal_names": [
     "Amylcinnamyl alcohol"
@@ -1347,7 +1347,7 @@
    "making_available_until": null,
    "conditional_transition": false,
    "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 5,
+   "products": 7,
    "share_pct": 0.0
   },
   {
@@ -1366,7 +1366,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 4,
+   "products": 6,
    "share_pct": 0.0
   },
   {
@@ -1386,25 +1386,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": false,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 4,
-   "share_pct": 0.0
-  },
-  {
-   "ref": "92",
-   "legal_names": [
-    "Evernia furfuracea extract"
-   ],
-   "label_as": null,
-   "cas": [
-    "90028-67-4"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": null,
-   "making_available_until": null,
-   "conditional_transition": false,
-   "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
-   "products": 3,
+   "products": 6,
    "share_pct": 0.0
   },
   {
@@ -1426,7 +1408,7 @@
    "making_available_until": "2028-07-31",
    "conditional_transition": true,
    "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 3,
+   "products": 5,
    "share_pct": 0.0
   },
   {
@@ -1439,6 +1421,42 @@
     "11031-45-1",
     "115-71-9",
     "77-42-9"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": "2026-07-31",
+   "making_available_until": "2028-07-31",
+   "conditional_transition": false,
+   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
+   "products": 5,
+   "share_pct": 0.0
+  },
+  {
+   "ref": "92",
+   "legal_names": [
+    "Evernia furfuracea extract"
+   ],
+   "label_as": null,
+   "cas": [
+    "90028-67-4"
+   ],
+   "leave_on_pct": 0.001,
+   "rinse_off_pct": 0.01,
+   "placing_on_market_until": null,
+   "making_available_until": null,
+   "conditional_transition": false,
+   "instrument": "Regulation (EC) No 1223/2009, Annex III (consolidated version 18.05.2026)",
+   "products": 4,
+   "share_pct": 0.0
+  },
+  {
+   "ref": "368",
+   "legal_names": [
+    "Eugenyl Acetate"
+   ],
+   "label_as": null,
+   "cas": [
+    "93-28-7"
    ],
    "leave_on_pct": 0.001,
    "rinse_off_pct": 0.01,
@@ -1490,13 +1508,13 @@
    "share_pct": 0.0
   },
   {
-   "ref": "368",
+   "ref": "342",
    "legal_names": [
-    "Eugenyl Acetate"
+    "Sclareol"
    ],
    "label_as": null,
    "cas": [
-    "93-28-7"
+    "515-03-7"
    ],
    "leave_on_pct": 0.001,
    "rinse_off_pct": 0.01,
@@ -1570,24 +1588,6 @@
    "label_as": null,
    "cas": [
     "90-02-8"
-   ],
-   "leave_on_pct": 0.001,
-   "rinse_off_pct": 0.01,
-   "placing_on_market_until": "2026-07-31",
-   "making_available_until": "2028-07-31",
-   "conditional_transition": false,
-   "instrument": "Commission Regulation (EU) 2023/1545 (OJ L 188, 27.7.2023, p. 1), corrected by OJ L 2025/90876",
-   "products": 0,
-   "share_pct": 0.0
-  },
-  {
-   "ref": "342",
-   "legal_names": [
-    "Sclareol"
-   ],
-   "label_as": null,
-   "cas": [
-    "515-03-7"
    ],
    "leave_on_pct": 0.001,
    "rinse_off_pct": 0.01,
