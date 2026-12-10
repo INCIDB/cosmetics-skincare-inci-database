@@ -144,7 +144,7 @@
 </div>
 </div>
 <p lang="en" style="font-size: 1.05rem; color: #94A3B8; line-height: 1.7; margin-bottom: 1.75rem;" translate="no">BHT is a substituted toluene that conforms to the formula:</p>
-<p style="font-size: 1rem; color: #CBD5E1; line-height: 1.75; margin-bottom: 1.75rem; padding-left: 1rem; border-left: 3px solid #06B6D4;"><span><strong translate="no">BHT</strong> figura en el inventario CosIng de la Comisión Europea en las categorías funcionales <span translate="no">Antioxidant, Fragrance</span>, con número CAS <span translate="no">128-37-0</span> y número CE <span translate="no">204-881-4</span>.</span> <span><span translate="no">BHT</span> es el nombre INCI de la sustancia conocida como <span translate="no">butylated hydroxytoluene</span> (DCI), registrada también como <span translate="no">butylhydroxytoluenum</span> (Ph. Eur.) y <span translate="no">2,6-Di-tert-butyl-p-cresol</span> (nombre químico).</span> <span>CosIng registra una restricción para este ingrediente (<span translate="no">III / 325</span>), así que consulta la entrada correspondiente del anexo antes de formular.</span> <span>En la muestra gratuita de INCIDB aparece en 12 etiquetas de producto y alcanza la posición 8 en <span translate="no">Cherry Fizz Premium Deodorant Stick</span>.</span></p>
+<p style="font-size: 1rem; color: #CBD5E1; line-height: 1.75; margin-bottom: 1.75rem; padding-left: 1rem; border-left: 3px solid #06B6D4;"><span><strong translate="no">BHT</strong> figura en el inventario CosIng de la Comisión Europea en las categorías funcionales <span translate="no">Antioxidant, Fragrance</span>, con número CAS <span translate="no">128-37-0</span> y número CE <span translate="no">204-881-4</span>.</span> <span><span translate="no">BHT</span> es el nombre INCI de la sustancia conocida como <span translate="no">butylated hydroxytoluene</span> (DCI), registrada también como <span translate="no">butylhydroxytoluenum</span> (Ph. Eur.) y <span translate="no">2,6-Di-tert-butyl-p-cresol</span> (nombre químico).</span> <span>CosIng registra una restricción para este ingrediente (<span translate="no">III / 325</span>), así que consulta la entrada correspondiente del anexo antes de formular.</span> <span>En la muestra gratuita de INCIDB aparece en 12 etiquetas de producto y alcanza la posición 8 en <span translate="no">Cherry Fizz</span>.</span></p>
 <div class="fact-grid">
 <div>
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #64748B; margin-bottom: 0.25rem;">NÚMERO DE REGISTRO CAS</div>
@@ -171,7 +171,7 @@ c) Other leave-on and rinse-off products</span> · <span>Concentración máxima:
 
 b) 0,1 %
 
-c) 0,8 %</span> · <span>Condiciones:</span> <span lang="en" translate="no">From 1 July 2023 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 1 January 2024 cosmetic products containing that substance and not complying with the restrictions shall not be made available on the Union market.</span> · <span>Instrumento:</span> <span lang="en" translate="no">(EU) 2022/2195</span> · <a href="https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/III/export-csv" rel="nofollow noopener">Fuente</a> <span>consultado el <span lang="en" translate="no">2026-10-10</span></span></li></ul></section>
+c) 0,8 %</span> · <span>Condiciones:</span> <span lang="en" translate="no">From 1 July 2023 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 1 January 2024 cosmetic products containing that substance and not complying with the restrictions shall not be made available on the Union market.</span> · <span>Instrumento:</span> <span lang="en" translate="no">(EU) 2022/2195</span> · <a href="https://api.tech.ec.europa.eu/cosing20/1.0/api/annexes/III/export-csv" rel="nofollow noopener">Fuente</a> <span>consultado el <span lang="en" translate="no">2026-12-10</span></span></li></ul></section>
 </div>
 <div style="margin-bottom: 2.5rem;">
 <h2 style="font-size: 1.5rem; margin-bottom: 1rem; color: #F8FAFC;">Productos de muestra que contienen <span translate="no">BHT</span></h2>
@@ -206,7 +206,7 @@ c) 0,8 %</span> · <span>Condiciones:</span> <span lang="en" translate="no">From
 <td style="padding: 0.75rem; color: #38BDF8; font-family: 'JetBrains Mono', monospace;">#23</td>
 </tr>
 <tr style="border-bottom: 1px solid #232838;">
-<td style="padding: 0.75rem; color: #F8FAFC; font-weight: 500;" translate="no">Cherry Fizz Premium Deodorant Stick</td>
+<td style="padding: 0.75rem; color: #F8FAFC; font-weight: 500;" translate="no">Cherry Fizz</td>
 <td style="padding: 0.75rem; color: #38BDF8; font-family: 'JetBrains Mono', monospace;">#8</td>
 </tr>
 <tr style="border-bottom: 1px solid #232838;">
@@ -228,7 +228,7 @@ c) 0,8 %</span> · <span>Condiciones:</span> <span lang="en" translate="no">From
 ingredients = pq.read_table('ingredients.parquet').to_pandas()
 target = ingredients[ingredients['inci_name'] == "BHT"]
 print(target[['ingredient_id', 'functions', 'cas_number', 'is_common_allergen']])</code></pre>
-<p style="color: #94A3B8; font-size: 0.88rem; margin-bottom: 1.25rem;">El snapshot completo abarca 20.435 productos. Se publica la cobertura de cada columna de enriquecimiento, tanto por nombre distinto como ponderada por aparición en etiquetas: consulta la <a href="/es/#coverage" style="color: #38BDF8;">tabla de cobertura</a>.</p>
+<p style="color: #94A3B8; font-size: 0.88rem; margin-bottom: 1.25rem;">El snapshot completo abarca 23.659 productos. Se publica la cobertura de cada columna de enriquecimiento, tanto por nombre distinto como ponderada por aparición en etiquetas: consulta la <a href="/es/#coverage" style="color: #38BDF8;">tabla de cobertura</a>.</p>
 <div style="text-align: right;">
 <a class="btn btn-primary" href="https://buy.stripe.com/3cIfZi5t6fzwazV1E43840g?client_reference_id=incidb_es_landing" style="padding: 0.75rem 1.5rem; text-decoration: none;">Obtén INCIDB Complete — $79 →</a>
 </div>
@@ -237,7 +237,7 @@ print(target[['ingredient_id', 'functions', 'cas_number', 'is_common_allergen']]
 </main>
 <footer style="background: #111318; border-top: 1px solid #232838; padding: 2rem 0; text-align: center; font-size: 0.85rem; color: #64748B; margin-top: auto;">
 <div class="container">
-<p>INCIDB · snapshot 2026.10 · cifras generadas a partir del informe de compilación</p>
+<p>INCIDB · snapshot 2026.12 · cifras generadas a partir del informe de compilación</p>
 <p style="margin-top: 0.5rem;"><a href="/es/schema" style="color: #38BDF8; text-decoration: none;">Especificación del esquema</a> · <a href="/LICENSE" style="color: #38BDF8; text-decoration: none;">Términos de licencia</a> · <a href="/es/documentation" style="color: #38BDF8; text-decoration: none;">Documentación</a></p>
 <p style="margin-top: 0.5rem; font-size: 0.78rem;">Datos de productos © colaboradores de Open Beauty Facts (ODbL v1.0). El enriquecimiento de ingredientes contiene datos de la base de datos CosIng de la Comisión Europea.</p>
 <div class="catalog-line" style="text-align:center; margin-top:14px; font-size:0.85rem; opacity:0.85;"><a href="https://dataengineered.io/">Parte del catálogo de DataEngineered →</a> · <a href="https://dataengineered.io/about">Acerca de</a> · <a href="https://dataengineered.io/terms">Términos</a> · <a href="https://dataengineered.io/privacy">Privacidad</a> · <a href="https://dataengineered.io/refund-policy">Política de reembolso</a></div>

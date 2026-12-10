@@ -1,12 +1,12 @@
 {
-  "allergen_flagged": 51,
-  "brands": 152,
-  "ingredients": 1123,
-  "ingredients_cosing_matched": 923,
+  "allergen_flagged": 50,
+  "brands": 153,
+  "ingredients": 1122,
+  "ingredients_cosing_matched": 922,
   "ingredients_with_cas": 796,
-  "ingredients_with_functions": 912,
-  "links": 4089,
-  "name_map_rows": 1467,
+  "ingredients_with_functions": 911,
+  "links": 4087,
+  "name_map_rows": 1466,
   "products": 200,
   "rated": 73
 }

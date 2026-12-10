@@ -1,572 +1,572 @@
 {
  "dataset": "INCIDB",
  "page": "https://incidb.dataengineered.io/stats/",
- "generated": "2026-11-28",
- "snapshot": "2026-10-10",
+ "generated": "2026-12-10",
+ "snapshot": "2026-12-10",
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) - attribute with a link to the page; product data (c) Open Beauty Facts contributors, ODbL v1.0; contains data from the European Commission CosIng database",
  "totals": {
-  "products": 20435,
-  "brands": 6527,
-  "ingredient_names": 46013,
-  "links": 382797,
-  "categorised": 13647
+  "products": 23659,
+  "brands": 7480,
+  "ingredient_names": 49543,
+  "links": 449215,
+  "categorised": 14316
  },
  "top_ingredients": [
   {
    "inci_name": "Aqua / Water",
-   "products": 14727,
-   "share_pct": 72.1
+   "products": 17083,
+   "share_pct": 72.2
   },
   {
    "inci_name": "PARFUM",
-   "products": 10498,
-   "share_pct": 51.4
+   "products": 12201,
+   "share_pct": 51.6
   },
   {
    "inci_name": "GLYCERIN",
-   "products": 10009,
-   "share_pct": 49.0
+   "products": 11576,
+   "share_pct": 48.9
   },
   {
    "inci_name": "CITRIC ACID",
-   "products": 7067,
-   "share_pct": 34.6
+   "products": 8227,
+   "share_pct": 34.8
   },
   {
    "inci_name": "SODIUM BENZOATE",
-   "products": 5581,
-   "share_pct": 27.3
+   "products": 6531,
+   "share_pct": 27.6
   },
   {
    "inci_name": "LIMONENE",
-   "products": 5491,
-   "share_pct": 26.9
+   "products": 6234,
+   "share_pct": 26.3
   },
   {
    "inci_name": "LINALOOL",
-   "products": 5421,
-   "share_pct": 26.5
-  },
-  {
-   "inci_name": "SODIUM CHLORIDE",
-   "products": 4781,
-   "share_pct": 23.4
+   "products": 6208,
+   "share_pct": 26.2
   },
   {
    "inci_name": "PHENOXYETHANOL",
-   "products": 4458,
-   "share_pct": 21.8
+   "products": 5621,
+   "share_pct": 23.8
+  },
+  {
+   "inci_name": "SODIUM CHLORIDE",
+   "products": 5505,
+   "share_pct": 23.3
   },
   {
    "inci_name": "SODIUM HYDROXIDE",
-   "products": 3867,
-   "share_pct": 18.9
+   "products": 4509,
+   "share_pct": 19.1
   },
   {
    "inci_name": "TOCOPHEROL",
-   "products": 3628,
-   "share_pct": 17.8
+   "products": 4319,
+   "share_pct": 18.3
   },
   {
    "inci_name": "COCAMIDOPROPYL BETAINE",
-   "products": 3600,
-   "share_pct": 17.6
+   "products": 4268,
+   "share_pct": 18.0
   },
   {
    "inci_name": "BENZYL ALCOHOL",
-   "products": 3095,
-   "share_pct": 15.1
-  },
-  {
-   "inci_name": "SODIUM LAURETH SULFATE",
-   "products": 2896,
-   "share_pct": 14.2
+   "products": 3600,
+   "share_pct": 15.2
   },
   {
    "inci_name": "PROPYLENE GLYCOL",
-   "products": 2887,
-   "share_pct": 14.1
+   "products": 3392,
+   "share_pct": 14.3
   },
   {
    "inci_name": "XANTHAN GUM",
-   "products": 2877,
-   "share_pct": 14.1
+   "products": 3300,
+   "share_pct": 13.9
+  },
+  {
+   "inci_name": "SODIUM LAURETH SULFATE",
+   "products": 3279,
+   "share_pct": 13.9
   },
   {
    "inci_name": "POTASSIUM SORBATE",
-   "products": 2857,
-   "share_pct": 14.0
-  },
-  {
-   "inci_name": "CITRONELLOL",
-   "products": 2765,
-   "share_pct": 13.5
+   "products": 3267,
+   "share_pct": 13.8
   },
   {
    "inci_name": "DIMETHICONE",
-   "products": 2621,
-   "share_pct": 12.8
+   "products": 3208,
+   "share_pct": 13.6
+  },
+  {
+   "inci_name": "CITRONELLOL",
+   "products": 3184,
+   "share_pct": 13.5
   },
   {
    "inci_name": "CETEARYL ALCOHOL",
-   "products": 2577,
-   "share_pct": 12.6
+   "products": 3030,
+   "share_pct": 12.8
   }
  ],
  "ingredient_groups": [
   {
    "group": "Fragrance (Parfum / Fragrance / Aroma)",
-   "products": 11692,
-   "share_pct": 57.2
+   "products": 13503,
+   "share_pct": 57.1
   },
   {
    "group": "EU-listed fragrance allergens",
-   "products": 9670,
-   "share_pct": 47.3
+   "products": 11081,
+   "share_pct": 46.8
   },
   {
    "group": "Phenoxyethanol",
-   "products": 4458,
-   "share_pct": 21.8
+   "products": 5621,
+   "share_pct": 23.8
   },
   {
    "group": "PEG compounds",
-   "products": 4421,
+   "products": 5122,
    "share_pct": 21.6
   },
   {
    "group": "Silicones",
-   "products": 4048,
-   "share_pct": 19.8
+   "products": 4905,
+   "share_pct": 20.7
   },
   {
    "group": "Sulfate surfactants (SLS / SLES)",
-   "products": 4039,
-   "share_pct": 19.8
+   "products": 4522,
+   "share_pct": 19.1
   },
   {
    "group": "Alcohol / Alcohol denat.",
-   "products": 2468,
-   "share_pct": 12.1
+   "products": 2797,
+   "share_pct": 11.8
   },
   {
    "group": "Mineral oil / Petrolatum",
-   "products": 1269,
-   "share_pct": 6.2
+   "products": 1515,
+   "share_pct": 6.4
   },
   {
    "group": "Parabens",
-   "products": 1041,
-   "share_pct": 5.1
+   "products": 1168,
+   "share_pct": 4.9
   }
  ],
  "actives": [
   {
    "active": "Vitamin E (Tocopherol, Tocopheryl acetate)",
-   "products": 5393,
-   "share_pct": 26.4
-  },
-  {
-   "active": "Glycolic / Lactic acid (AHAs)",
-   "products": 1317,
-   "share_pct": 6.4
+   "products": 6449,
+   "share_pct": 27.3
   },
   {
    "active": "Hyaluronic acid / Sodium hyaluronate",
-   "products": 1300,
-   "share_pct": 6.4
+   "products": 1721,
+   "share_pct": 7.3
+  },
+  {
+   "active": "Glycolic / Lactic acid (AHAs)",
+   "products": 1575,
+   "share_pct": 6.7
   },
   {
    "active": "Vitamin C and derivatives",
-   "products": 1215,
-   "share_pct": 5.9
+   "products": 1493,
+   "share_pct": 6.3
   },
   {
    "active": "Niacinamide",
-   "products": 907,
-   "share_pct": 4.4
+   "products": 1190,
+   "share_pct": 5.0
   },
   {
    "active": "Salicylic acid",
-   "products": 737,
-   "share_pct": 3.6
+   "products": 879,
+   "share_pct": 3.7
   },
   {
    "active": "Ceramides",
-   "products": 269,
-   "share_pct": 1.3
+   "products": 358,
+   "share_pct": 1.5
   },
   {
    "active": "Retinoids (Retinol, Retinyl esters)",
-   "products": 234,
-   "share_pct": 1.1
+   "products": 294,
+   "share_pct": 1.2
   }
  ],
  "ingredient_count": {
   "median": 18,
-  "mean": 18.7,
+  "mean": 19.0,
   "max": 207,
   "buckets": [
    {
     "bucket": "1 to 5",
-    "products": 2433,
-    "share_pct": 11.9
+    "products": 2615,
+    "share_pct": 11.1
    },
    {
     "bucket": "6 to 10",
-    "products": 1988,
+    "products": 2299,
     "share_pct": 9.7
    },
    {
     "bucket": "11 to 15",
-    "products": 3754,
-    "share_pct": 18.4
+    "products": 4304,
+    "share_pct": 18.2
    },
    {
     "bucket": "16 to 20",
-    "products": 4352,
-    "share_pct": 21.3
+    "products": 5027,
+    "share_pct": 21.2
    },
    {
     "bucket": "21 to 30",
-    "products": 5377,
-    "share_pct": 26.3
+    "products": 6401,
+    "share_pct": 27.1
    },
    {
     "bucket": "31 to 50",
-    "products": 2229,
-    "share_pct": 10.9
+    "products": 2677,
+    "share_pct": 11.3
    },
    {
     "bucket": "51 or more",
-    "products": 301,
-    "share_pct": 1.5
+    "products": 335,
+    "share_pct": 1.4
    }
   ],
   "by_category": [
    {
     "label": "Facial creams",
     "tag": "en:facial-creams",
-    "products": 331,
+    "products": 362,
     "median": 27
    },
    {
     "label": "Sunscreens",
     "tag": "en:sunscreen",
-    "products": 366,
+    "products": 386,
     "median": 27
    },
    {
     "label": "Makeup",
     "tag": "en:makeup",
-    "products": 582,
+    "products": 592,
     "median": 25
-   },
-   {
-    "label": "Hair conditioners",
-    "tag": "en:hair-conditioners",
-    "products": 183,
-    "median": 24
    },
    {
     "label": "Shampoos",
     "tag": "en:shampoos",
-    "products": 1079,
+    "products": 1138,
+    "median": 23
+   },
+   {
+    "label": "Hair conditioners",
+    "tag": "en:hair-conditioners",
+    "products": 202,
     "median": 23
    },
    {
     "label": "Body creams",
     "tag": "en:body-creams",
-    "products": 259,
+    "products": 271,
     "median": 22
    },
    {
     "label": "Hand creams",
     "tag": "en:hand-creams",
-    "products": 223,
-    "median": 22
+    "products": 228,
+    "median": 21
    },
    {
     "label": "Shower gels",
     "tag": "en:shower-gels",
-    "products": 579,
+    "products": 605,
     "median": 19
    },
    {
     "label": "Toothpastes",
     "tag": "en:toothpastes",
-    "products": 578,
+    "products": 612,
     "median": 16
    },
    {
     "label": "Soaps",
     "tag": "en:soaps",
-    "products": 654,
+    "products": 684,
     "median": 15
    },
    {
     "label": "Deodorants",
     "tag": "en:deodorants",
-    "products": 722,
+    "products": 754,
     "median": 15
    },
    {
     "label": "Perfumes",
     "tag": "en:perfumes",
-    "products": 207,
+    "products": 222,
     "median": 15
    },
    {
     "label": "Cleansers",
     "tag": "en:cleansers",
-    "products": 190,
+    "products": 199,
     "median": 14
    }
   ]
  },
  "first_ingredient": {
-  "denominator": 20434,
+  "denominator": 23658,
   "rows": [
    {
     "inci_name": "AQUA",
-    "products": 8803,
+    "products": 10204,
     "share_pct": 43.1
    },
    {
     "inci_name": "WATER",
-    "products": 1824,
-    "share_pct": 8.9
+    "products": 2388,
+    "share_pct": 10.1
    },
    {
     "inci_name": "ALCOHOL DENAT.",
-    "products": 526,
+    "products": 608,
     "share_pct": 2.6
    },
    {
     "inci_name": "BUTANE",
-    "products": 387,
+    "products": 439,
     "share_pct": 1.9
    },
    {
     "inci_name": "SODIUM PALMATE",
-    "products": 254,
+    "products": 273,
     "share_pct": 1.2
    },
    {
     "inci_name": "GLYCERIN",
-    "products": 156,
-    "share_pct": 0.8
+    "products": 176,
+    "share_pct": 0.7
    },
    {
     "inci_name": "SORBITOL",
-    "products": 150,
+    "products": 166,
     "share_pct": 0.7
    },
    {
     "inci_name": "ALCOHOL",
-    "products": 141,
+    "products": 159,
     "share_pct": 0.7
    },
    {
+    "inci_name": "TALC",
+    "products": 131,
+    "share_pct": 0.6
+   },
+   {
     "inci_name": "BUTYL ACETATE",
-    "products": 107,
+    "products": 123,
     "share_pct": 0.5
    },
    {
-    "inci_name": "TALC",
-    "products": 91,
+    "inci_name": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+    "products": 105,
     "share_pct": 0.4
    },
    {
-    "inci_name": "CALCIUM CARBONATE",
-    "products": 90,
-    "share_pct": 0.4
-   },
-   {
-    "inci_name": "PETROLATUM",
-    "products": 80,
+    "inci_name": "ETHYL ACETATE",
+    "products": 102,
     "share_pct": 0.4
    }
   ]
  },
  "annex_iii": {
-  "products_with_any": 14094,
-  "share_pct": 69.0,
-  "names_in_catalogue": 309,
+  "products_with_any": 16363,
+  "share_pct": 69.2,
+  "names_in_catalogue": 320,
   "top": [
    {
     "inci_name": "LIMONENE",
-    "products": 5491,
-    "share_pct": 26.9
+    "products": 6234,
+    "share_pct": 26.3
    },
    {
     "inci_name": "LINALOOL",
-    "products": 5421,
-    "share_pct": 26.5
+    "products": 6208,
+    "share_pct": 26.2
    },
    {
     "inci_name": "SODIUM HYDROXIDE",
-    "products": 3867,
-    "share_pct": 18.9
+    "products": 4509,
+    "share_pct": 19.1
    },
    {
     "inci_name": "BENZYL ALCOHOL",
-    "products": 3095,
-    "share_pct": 15.1
+    "products": 3600,
+    "share_pct": 15.2
    },
    {
     "inci_name": "CITRONELLOL",
-    "products": 2765,
+    "products": 3184,
     "share_pct": 13.5
    },
    {
     "inci_name": "HEXYL CINNAMAL",
-    "products": 2444,
-    "share_pct": 12.0
+    "products": 2875,
+    "share_pct": 12.2
    },
    {
     "inci_name": "GERANIOL",
-    "products": 2392,
-    "share_pct": 11.7
+    "products": 2690,
+    "share_pct": 11.4
    },
    {
     "inci_name": "BENZYL SALICYLATE",
-    "products": 1704,
-    "share_pct": 8.3
+    "products": 1987,
+    "share_pct": 8.4
    },
    {
     "inci_name": "COUMARIN",
-    "products": 1634,
+    "products": 1899,
     "share_pct": 8.0
    },
    {
     "inci_name": "CITRAL",
-    "products": 1473,
-    "share_pct": 7.2
+    "products": 1658,
+    "share_pct": 7.0
    }
   ]
  },
  "functions": {
-  "denominator_positions": 322855,
+  "denominator_positions": 382903,
   "rows": [
    {
     "function": "FRAGRANCE",
-    "positions": 88596,
-    "share_pct": 27.4
+    "positions": 104287,
+    "share_pct": 27.2
    },
    {
     "function": "SKIN CONDITIONING",
-    "positions": 78220,
-    "share_pct": 24.2
+    "positions": 94343,
+    "share_pct": 24.6
    },
    {
     "function": "VISCOSITY CONTROLLING",
-    "positions": 68527,
+    "positions": 81068,
     "share_pct": 21.2
    },
    {
     "function": "PERFUMING",
-    "positions": 67364,
-    "share_pct": 20.9
+    "positions": 78687,
+    "share_pct": 20.6
    },
    {
     "function": "SOLVENT",
-    "positions": 54325,
-    "share_pct": 16.8
+    "positions": 63659,
+    "share_pct": 16.6
    },
    {
     "function": "SKIN CONDITIONING - EMOLLIENT",
-    "positions": 42146,
-    "share_pct": 13.1
+    "positions": 50360,
+    "share_pct": 13.2
    },
    {
     "function": "SURFACTANT - CLEANSING",
-    "positions": 40443,
-    "share_pct": 12.5
-   },
-   {
-    "function": "SURFACTANT - EMULSIFYING",
-    "positions": 38311,
-    "share_pct": 11.9
+    "positions": 47184,
+    "share_pct": 12.3
    },
    {
     "function": "HAIR CONDITIONING",
-    "positions": 37693,
+    "positions": 44987,
+    "share_pct": 11.7
+   },
+   {
+    "function": "SURFACTANT - EMULSIFYING",
+    "positions": 44870,
     "share_pct": 11.7
    },
    {
     "function": "HUMECTANT",
-    "positions": 27395,
-    "share_pct": 8.5
+    "positions": 32352,
+    "share_pct": 8.4
    },
    {
     "function": "PRESERVATIVE",
-    "positions": 25256,
+    "positions": 29981,
     "share_pct": 7.8
    },
    {
     "function": "ANTISTATIC",
-    "positions": 21564,
-    "share_pct": 6.7
+    "positions": 25973,
+    "share_pct": 6.8
    }
   ]
  },
  "coverage": {
-  "cosing_matched_names": 5603,
-  "cosing_matched_names_pct": 12.2,
-  "cosing_matched_positions": 326770,
-  "cosing_matched_positions_pct": 85.4,
-  "name_map_rows": 79047,
+  "cosing_matched_names": 5984,
+  "cosing_matched_names_pct": 12.1,
+  "cosing_matched_positions": 387495,
+  "cosing_matched_positions_pct": 86.3,
+  "name_map_rows": 85460,
   "methods": [
    {
     "method": "unresolved",
-    "rows": 35066,
-    "share_pct": 44.4
+    "rows": 38017,
+    "share_pct": 44.5
    },
    {
     "method": "split",
-    "rows": 12364,
-    "share_pct": 15.6
+    "rows": 13079,
+    "share_pct": 15.3
    },
    {
     "method": "exact",
-    "rows": 10431,
+    "rows": 11315,
     "share_pct": 13.2
    },
    {
     "method": "cleaned",
-    "rows": 7899,
-    "share_pct": 10.0
+    "rows": 8737,
+    "share_pct": 10.2
    },
    {
     "method": "unresolved_residual",
-    "rows": 7097,
-    "share_pct": 9.0
+    "rows": 7459,
+    "share_pct": 8.7
    },
    {
     "method": "paren_stripped",
-    "rows": 4501,
-    "share_pct": 5.7
+    "rows": 5068,
+    "share_pct": 5.9
    },
    {
     "method": "slash_variant",
-    "rows": 931,
-    "share_pct": 1.2
+    "rows": 950,
+    "share_pct": 1.1
    },
    {
     "method": "synonym_map",
-    "rows": 281,
-    "share_pct": 0.4
+    "rows": 294,
+    "share_pct": 0.3
    },
    {
     "method": "slash_same_cas",
-    "rows": 256,
+    "rows": 259,
     "share_pct": 0.3
    },
    {
     "method": "percent_stripped",
-    "rows": 175,
-    "share_pct": 0.2
+    "rows": 236,
+    "share_pct": 0.3
    },
    {
     "method": "typo_map",

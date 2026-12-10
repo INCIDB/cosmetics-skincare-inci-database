@@ -1,6 +1,6 @@
 # INCIDB Apache Parquet Technical Specification
 
-Snapshot <!--claims:snapshot-->2026.10<!--/claims-->. Every table ships twice: as pipe-delimited (`|`) UTF-8 CSV
+Snapshot <!--claims:snapshot-->2026.12<!--/claims-->. Every table ships twice: as pipe-delimited (`|`) UTF-8 CSV
 and as an Apache Parquet archive written with `pyarrow` (Snappy compression,
 dictionary encoding where it pays). Both carry identical columns, so you can
 prototype against the CSV and ship against the Parquet.
@@ -9,13 +9,13 @@ prototype against the CSV and ship against the Parquet.
 
 | Table | Parquet size | CSV size | Rows | Columns |
 | :--- | ---: | ---: | ---: | ---: |
-| `brands` | <!--archive:parquet_mib.brands-->0.12<!--/archive--> MiB | <!--archive:csv_mib.brands-->0.12<!--/archive--> MiB | <!--claims:brands-->6,542<!--/claims--> | 2 |
-| `products` | <!--archive:parquet_mib.products-->5.11<!--/archive--> MiB | <!--archive:csv_mib.products-->10.60<!--/archive--> MiB | <!--claims:products-->20,435<!--/claims--> | 7 |
-| `ingredients` | <!--archive:parquet_mib.ingredients-->2.11<!--/archive--> MiB | <!--archive:csv_mib.ingredients-->4.39<!--/archive--> MiB | <!--claims:ingredients-->46,013<!--/claims--> | 20 |
-| `product_ingredients` | <!--archive:parquet_mib.product_ingredients-->1.12<!--/archive--> MiB | <!--archive:csv_mib.product_ingredients-->5.43<!--/archive--> MiB | <!--claims:links-->382,797<!--/claims--> | 4 |
-| `ingredient_name_map` | <!--archive:parquet_mib.ingredient_name_map-->4.24<!--/archive--> MiB | <!--archive:csv_mib.ingredient_name_map-->19.88<!--/archive--> MiB | <!--claims:name_map_rows-->79,047<!--/claims--> | 7 |
-| `fragrance_allergens` | <!--archive:parquet_mib.fragrance_allergens-->0.02<!--/archive--> MiB | <!--archive:csv_mib.fragrance_allergens-->0.10<!--/archive--> MiB | <!--claims:fragrance_allergens_rows-->277<!--/claims--> | 18 |
-| `regulatory_status` | <!--archive:parquet_mib.regulatory_status-->0.05<!--/archive--> MiB | <!--archive:csv_mib.regulatory_status-->0.27<!--/archive--> MiB | <!--claims:regulatory_status_rows-->641<!--/claims--> | 15 |
+| `brands` | <!--archive:parquet_mib.brands-->0.14<!--/archive--> MiB | <!--archive:csv_mib.brands-->0.14<!--/archive--> MiB | <!--claims:brands-->7,490<!--/claims--> | 2 |
+| `products` | <!--archive:parquet_mib.products-->5.78<!--/archive--> MiB | <!--archive:csv_mib.products-->12.17<!--/archive--> MiB | <!--claims:products-->23,659<!--/claims--> | 7 |
+| `ingredients` | <!--archive:parquet_mib.ingredients-->2.23<!--/archive--> MiB | <!--archive:csv_mib.ingredients-->4.68<!--/archive--> MiB | <!--claims:ingredients-->49,543<!--/claims--> | 20 |
+| `product_ingredients` | <!--archive:parquet_mib.product_ingredients-->1.30<!--/archive--> MiB | <!--archive:csv_mib.product_ingredients-->6.42<!--/archive--> MiB | <!--claims:links-->449,215<!--/claims--> | 4 |
+| `ingredient_name_map` | <!--archive:parquet_mib.ingredient_name_map-->4.50<!--/archive--> MiB | <!--archive:csv_mib.ingredient_name_map-->21.05<!--/archive--> MiB | <!--claims:name_map_rows-->85,460<!--/claims--> | 7 |
+| `fragrance_allergens` | <!--archive:parquet_mib.fragrance_allergens-->0.02<!--/archive--> MiB | <!--archive:csv_mib.fragrance_allergens-->0.10<!--/archive--> MiB | <!--claims:fragrance_allergens_rows-->287<!--/claims--> | 18 |
+| `regulatory_status` | <!--archive:parquet_mib.regulatory_status-->0.06<!--/archive--> MiB | <!--archive:csv_mib.regulatory_status-->0.28<!--/archive--> MiB | <!--claims:regulatory_status_rows-->657<!--/claims--> | 15 |
 
 Parquet is roughly **<!--archive:parquet_saving_pct-->69<!--/archive-->%** smaller than the equivalent CSV across the whole
 snapshot — less than the headline figures compression benchmarks usually
